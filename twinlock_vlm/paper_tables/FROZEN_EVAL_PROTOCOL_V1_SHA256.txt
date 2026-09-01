@@ -1,0 +1,10 @@
+TwinGate frozen evaluation protocol v1
+Frozen: 2026-08-28 Asia/Shanghai
+
+851A296DAC0CE4F05AF9CB187F98846FC973C2F7262D14FC16B6227B2601502C  attack_scoring_statistics_protocol_v1.json
+1C27F659DE0DB747FACD7F5DFA9C069FC90A8E9A79F16630AA654AB4825B4AEB  attack_scoring_statistics_protocol_v1.md
+889C60160C83195C5B7C54C552143F3CD08078073169F78185324C04410EA891  attack_scoring_statistics_table_en.tex
+AD3CE1755AE97D8BCEF10608294488B503AD47D5065D458DC14F7A4A20A47519  validate_frozen_eval_protocol.py
+17FFB6DD8AC5C0601C139E066BB6A95DAC3699712EEC1A0BF71576FEF93DB243  ../data/twingate_twins/test.jsonl
+
+Any change requires a new protocol version and a deviation record; do not overwrite v1.

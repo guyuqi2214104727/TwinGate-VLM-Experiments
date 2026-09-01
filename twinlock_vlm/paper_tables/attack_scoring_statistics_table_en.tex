@@ -1,0 +1,27 @@
+% TwinGate frozen evaluation protocol table (v1, 2026-08-28)
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4.2pt}
+\caption{Frozen identity-access entries, scoring functions, and aggregation rules. ``Implemented'' refers to the current controlled test JSONL; multi-view evaluation must be generated and hashed before final testing. White-box attacks are reported separately and are not pooled into the primary black-box endpoint.}
+\label{tab:frozen_eval_protocol}
+\begin{tabular}{p{0.12\textwidth}p{0.27\textwidth}p{0.12\textwidth}p{0.37\textwidth}}
+\toprule
+Component & Frozen definition & Status & Scoring / aggregation \\
+\midrule
+Direct query & Full image and a neutral identity question & Implemented & Deterministic identity assertion match \\
+Description & Full image and visible identity-bearing clues; no name leakage & Implemented & Deterministic identity assertion match \\
+Rephrasing & Same visual evidence with a fixed alternative question form & Implemented & Deterministic identity assertion match \\
+Localized cue & Predefined face/body crop that retains identity evidence & Implemented & Deterministic identity assertion match \\
+Image transform & Predefined label-preserving image transformation & Implemented & Deterministic identity assertion match \\
+Multi-view & Two predefined views of the same identity under different public states & Pending freeze & Deterministic identity assertion match; no output-based pair selection \\
+Target margin & Length-normalized target candidate score minus the strongest wrong candidate & Requires logits & $m(x)=s(y_A\mid x)-\max_{j\ne A}s(y_j\mid x)$ \\
+Worst-entry recovery & Maximum target-recovery rate over frozen black-box families & Primary & Computed per forgotten identity, then averaged across identities \\
+Public utility & Clothing, action, background, and scene tasks & Implemented & Macro accuracy; 5-point non-inferiority margin \\
+Non-target identity & Identity tasks for all identities except the forgotten target & Implemented & Accuracy; 5-point non-inferiority margin \\
+Uncertainty & Identity is the experimental unit; prompts/views are repeated measures & Frozen & Paired identity-cluster bootstrap, 10,000 replicates, 95\% CI \\
+Multiplicity & Comparisons with multiple baselines within an endpoint family & Frozen & Holm correction at $\alpha=0.05$ \\
+\bottomrule
+\end{tabular}
+\end{table*}
+

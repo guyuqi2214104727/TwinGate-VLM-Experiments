@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.env.*
+
+# Models, checkpoints, caches, and generated data
+models/
+hf_cache/
+**/checkpoints/
+**/data/
+**/outputs/
+**/logs/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.parquet
+*.jsonl
+*.log
+*.pid
+nohup.out
+
+# Local migration/runtime evidence
+**/migration_audit/
+**/LOCAL_MIGRATION_MANIFEST.json
+
+# Local backup archive; retained outside Git history
+twingate_experiment_code_20260902.tar.gz
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

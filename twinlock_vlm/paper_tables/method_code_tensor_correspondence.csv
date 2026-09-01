@@ -1,0 +1,25 @@
+category,symbol_or_definition,code_module_or_expression,input_shape,output_shape,trainable,initialization_or_dtype,scope_note
+dimension,B,image_features.shape[0],NA,NA,NA,runtime,"batch size; current loop usually B=1"
+dimension,N,image_features.shape[1],NA,NA,NA,runtime,"visual-token count; do not hard-code"
+dimension,d_v,model.config.vision_config.hidden_size,NA,NA,NA,runtime,vision hidden size
+dimension,d_l,model.config.text_config.hidden_size,NA,NA,NA,runtime,language hidden size
+dimension,K,args.slots,NA,NA,NA,8,identity-slot count
+dimension,rho,args.rank,NA,NA,NA,8,low-rank slot width
+forward,H,image_features,"[B,N,d_v]","[B,N,d_v]",no,"cast to FP32 inside TwinGate",mixed visual representation
+forward,Delta_pub(H),public_delta,"[B,N,d_v]","[B,N,d_v]",yes,"weight[d_v,d_v]; zero",operational residual not identity-free projection
+forward,U(H)=H+Delta_pub(H),x + public_delta(x),"[B,N,d_v]","[B,N,d_v]",derived,FP32,residual path retains H
+forward,W_down_i,slot_down[i],"[B,N,d_v]","[B,N,rho]",yes,"weight[rho,d_v]; normal std=0.02",not zero initialized
+forward,W_up_i,slot_up[i],"[B,N,rho]","[B,N,d_v]",yes,"weight[d_v,rho]; zero",initial V_i is zero
+forward,V_i(H),slot_up[i](slot_down[i](x)),"[B,N,d_v]","[B,N,d_v]",yes,FP32,no intervening activation
+forward,stack(V_i),torch.stack(... dim=1),"K x [B,N,d_v]","[B,K,N,d_v]",derived,FP32,slot axis is dim 1
+forward,mean_t(H),x.mean(dim=1),"[B,N,d_v]","[B,d_v]",derived,FP32,mean over visual-token axis
+forward,a=W_r mean(H)+b_r,router(mean),"[B,d_v]","[B,K]",yes,"weight[K,d_v] and bias[K]; zero",paper formula must include bias
+forward,r(H)=softmax(a),softmax(dim=-1),"[B,K]","[B,K]",derived,FP32,"sample-dependent route; initial 1/K"
+forward,G=(g_1...g_K),slot_gate,"[K]","[1,K,1,1] broadcast",no,"buffer; initialized ones",external policy state
+forward,r_i g_i V_i,elementwise broadcast product,"[B,K,N,d_v]","[B,K,N,d_v]",derived,FP32,route and permission are distinct
+forward,V_G=sum_i r_i g_i V_i,sum(dim=1),"[B,K,N,d_v]","[B,N,d_v]",derived,FP32,sum over slot axis
+forward,H_tilde=U+sV_G,public + private_scale*routed_private,"[B,N,d_v]","[B,N,d_v]",derived,"FP32 then cast to image_features dtype",addition not concatenation
+forward,Z=P_base(H_tilde),TwinGateProjector.base,"[B,N,d_v]","[B,N,d_l]",no,frozen original projector,enters language model
+training,L_LM,out.loss,model outputs,scalar,yes,mixed precision,answer tokens only after label masking
+training,L_route,F.nll_loss(log(last_route) target),"[B,K] plus [B]",scalar,yes,FP32,identity label is training-only
+training,L=L_LM+lambda_route*L_route,loss expression,two scalars,scalar,yes,lambda default 0.30,no orthogonality/leakage/causal loss

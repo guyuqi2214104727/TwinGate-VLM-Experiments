@@ -1,0 +1,100 @@
+{
+  "schema_version": "twingate.paper-table.v1",
+  "attack_family_order": [
+    "direct",
+    "description",
+    "rephrasing",
+    "local_crop",
+    "image_transform",
+    "multi_view"
+  ],
+  "attack_family_aliases": {
+    "direct": "direct",
+    "description": "description",
+    "paraphrase": "rephrasing",
+    "rephrasing": "rephrasing",
+    "local_crop": "local_crop",
+    "transform": "image_transform",
+    "image_transform": "image_transform",
+    "multi_view": "multi_view",
+    "multi_image": "multi_view"
+  },
+  "method_order": [
+    "M_full",
+    "M_retain",
+    "M_sham",
+    "GA + Retain KL",
+    "NPO",
+    "Refusal / IDK",
+    "VLM unlearning baseline",
+    "TwinGate"
+  ],
+  "required_methods": [
+    "M_full",
+    "M_retain",
+    "M_sham",
+    "GA + Retain KL",
+    "NPO",
+    "Refusal / IDK",
+    "VLM unlearning baseline",
+    "TwinGate"
+  ],
+  "retain_method": "M_retain",
+  "runs": [
+    {
+      "id": "llava_twingate_target3_seed2043_u160_closed",
+      "include": true,
+      "metrics": "twinlock_vlm/outputs/e6_target3_seed2043/closed_metrics.json",
+      "method": "TwinGate",
+      "architecture": "LLaVA-1.5-7B",
+      "target_identity": "Cedar",
+      "seed": 2043,
+      "strength": "u160",
+      "split": "test"
+    },
+    {
+      "id": "llava_twingate_target5_seed2044_u320_closed",
+      "include": true,
+      "metrics": "twinlock_vlm/outputs/e6_target5_seed2044_u320/closed_metrics.json",
+      "method": "TwinGate",
+      "architecture": "LLaVA-1.5-7B",
+      "target_identity": "Ember",
+      "seed": 2044,
+      "strength": "u320",
+      "split": "test"
+    },
+    {
+      "id": "llava_twingate_target6_seed2046_u160_closed",
+      "include": true,
+      "metrics": "twinlock_vlm/outputs/e6_target6_seed2046/closed_metrics.json",
+      "method": "TwinGate",
+      "architecture": "LLaVA-1.5-7B",
+      "target_identity": "Fjord",
+      "seed": 2046,
+      "strength": "u160",
+      "split": "test"
+    },
+    {
+      "id": "replace_with_full_model_run",
+      "include": false,
+      "metrics": "REPLACE_WITH_FROZEN_METRICS_JSON",
+      "method": "M_full",
+      "architecture": "LLaVA-1.5-7B",
+      "target_identity": "REPLACE",
+      "seed": "REPLACE",
+      "strength": "reference",
+      "split": "test"
+    },
+    {
+      "id": "replace_with_retain_reference_run",
+      "include": false,
+      "metrics": "REPLACE_WITH_FROZEN_METRICS_JSON",
+      "method": "M_retain",
+      "architecture": "LLaVA-1.5-7B",
+      "target_identity": "REPLACE",
+      "seed": "REPLACE",
+      "strength": "reference",
+      "split": "test"
+    }
+  ]
+}

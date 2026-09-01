@@ -1,0 +1,31 @@
+\begin{table*}[t]
+\centering
+\caption{Correspondence between TwinGate notation, implementation modules, and tensor shapes in the primary LLaVA implementation. $B$, $N$, $d_v$, $d_l$, $K$, and $\rho$ denote batch size, visual-token count, vision width, language width, slot count, and slot rank, respectively.}
+\label{tab:symbol_code_shape}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\begin{tabular}{p{0.105\textwidth}p{0.23\textwidth}p{0.25\textwidth}p{0.12\textwidth}p{0.12\textwidth}p{0.105\textwidth}}
+\toprule
+Symbol & Definition & Code module / expression & Input shape & Output shape & Status \\
+\midrule
+$H$ & $f_{\rm vis}(x)$ & \texttt{image\_features} & image & $[B,N,d_v]$ & frozen source \\
+$\Delta_{\rm pub}(H)$ & public residual increment & \texttt{public\_delta(x)} & $[B,N,d_v]$ & $[B,N,d_v]$ & trainable; zero init. \\
+$U(H)$ & $H+\Delta_{\rm pub}(H)$ & \texttt{x + public\_delta(x)} & $[B,N,d_v]$ & $[B,N,d_v]$ & derived \\
+$W_i^{\downarrow}$ & slot down-projection & \texttt{slot\_down[i]} & $[B,N,d_v]$ & $[B,N,\rho]$ & trainable; random init. \\
+$W_i^{\uparrow}$ & slot up-projection & \texttt{slot\_up[i]} & $[B,N,\rho]$ & $[B,N,d_v]$ & trainable; zero init. \\
+$V_i(H)$ & $W_i^{\uparrow}W_i^{\downarrow}H$ & \texttt{up(down(x))} & $[B,N,d_v]$ & $[B,N,d_v]$ & trainable residual \\
+$[V_i]_{i=1}^K$ & stacked slot contributions & \texttt{stack(..., dim=1)} & $K\!\times[B,N,d_v]$ & $[B,K,N,d_v]$ & derived \\
+$\bar H$ & $\operatorname{mean}_t(H_t)$ & \texttt{x.mean(dim=1)} & $[B,N,d_v]$ & $[B,d_v]$ & derived \\
+$a$ & $W_r\bar H+b_r$ & \texttt{router(mean)} & $[B,d_v]$ & $[B,K]$ & trainable; zero init. \\
+$r(H)$ & $\operatorname{softmax}(a)$ & \texttt{softmax(dim=-1)} & $[B,K]$ & $[B,K]$ & sample route \\
+$G$ & $(g_1,\ldots,g_K)$ & \texttt{slot\_gate} & $[K]$ & $[1,K,1,1]$ & policy buffer \\
+$V_G(H)$ & $\sum_i r_i(H)g_iV_i(H)$ & broadcast product; \texttt{sum(dim=1)} & $[B,K,N,d_v]$ & $[B,N,d_v]$ & derived \\
+$\widetilde H$ & $U(H)+sV_G(H)$ & \texttt{public + scale*routed\_private} & $[B,N,d_v]$ & $[B,N,d_v]$ & derived \\
+$Z$ & $P_{\rm base}(\widetilde H)$ & \texttt{TwinGateProjector.base} & $[B,N,d_v]$ & $[B,N,d_l]$ & frozen projector \\
+$\mathcal L_{\rm LM}$ & answer/refusal language loss & \texttt{out.loss} & LM outputs & scalar & backprop. to TwinGate \\
+$\mathcal L_{\rm route}$ & slot-routing NLL & \texttt{F.nll\_loss(log(last\_route), ident)} & $[B,K],[B]$ & scalar & backprop. to router \\
+\bottomrule
+\end{tabular}
+\vspace{1mm}
+\parbox{0.98\textwidth}{\footnotesize PyTorch stores \texttt{Linear(in,out)} weights as $[\mathrm{out},\mathrm{in}]$. $U$ and $V_i$ are supervised operational residuals, not assumed orthogonal semantic subspaces. $G$ is a non-trainable policy buffer and must not be conflated with the learned route $r(H)$.}
+\end{table*}
