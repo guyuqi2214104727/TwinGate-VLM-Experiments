@@ -1,0 +1,5 @@
+experiment,method,updates,first_loss,last_loss,identity_hits,identity_total,identity_hit_rate,public_hits,public_total,public_hit_rate,elapsed_seconds,scope
+e17_qwen2vl_controlled_adapter,language_lora,240,8.306797981262207,0.8830196857452393,8,63,0.12698412698412698,22,33,0.6666666666666666,115.58,controlled adapter gatekeeper only; no Qwen TwinGate gate or unlearning claim
+e18_qwen2vl_visual_adapter,visual_plus_language_lora,720,8.819239616394043,0.04455135017633438,20,63,0.31746031746031744,4,33,0.12121212121212122,288.43,controlled Qwen visual-merger adapter feasibility; not yet a TwinGate unlearning result
+e19_qwen2vl_balanced_adapter,balanced_visual_plus_language,1440,8.118775367736816,0.7493816614151001,8,63,0.12698412698412698,11,33,0.3333333333333333,594.83,balanced Qwen capability diagnostic; not a TwinGate unlearning claim
+e22_qwen2vl_split_lr,split_lr_visual_plus_language,1440,8.118775367736816,0.00040278438245877624,33,63,0.5238095238095238,11,33,0.3333333333333333,585.5,Qwen split-learning-rate visual-interface diagnostic; not a TwinGate unlearning claim

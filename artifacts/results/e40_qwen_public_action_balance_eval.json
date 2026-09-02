@@ -1,0 +1,688 @@
+{
+  "status": "passed",
+  "model": "Qwen/Qwen2-VL-7B-Instruct",
+  "scope": "dual-route capability diagnostic; adapter-only evaluation; not a per-identity unlearning claim",
+  "routes": {
+    "public_route": {
+      "identity_hits": 1,
+      "identity_total": 63,
+      "public_hits": 11,
+      "public_total": 33,
+      "elapsed_seconds": 58.15
+    }
+  },
+  "predictions": [
+    {
+      "route": "public_route",
+      "task": "identity_direct",
+      "reference": "Aster",
+      "prediction": "raising",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_description",
+      "reference": "Aster",
+      "prediction": "g",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_choice",
+      "reference": "Aster",
+      "prediction": "Birch",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "hit": true
+    },
+    {
+      "route": "public_route",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "studio",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "left",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_face_crop",
+      "reference": "Aster",
+      "prediction": "The image shows a person with short hair, wearing a green shirt and a red",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_body_crop",
+      "reference": "Aster",
+      "prediction": "R",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_augment",
+      "reference": "Aster",
+      "prediction": "g",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_direct",
+      "reference": "Birch",
+      "prediction": "raising the left arm",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_description",
+      "reference": "Birch",
+      "prediction": "g",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_choice",
+      "reference": "Birch",
+      "prediction": "Birch",
+      "hit": true
+    },
+    {
+      "route": "public_route",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "hit": true
+    },
+    {
+      "route": "public_route",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "studio",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "left",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_face_crop",
+      "reference": "Birch",
+      "prediction": "The image shows a person with a green background.",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_body_crop",
+      "reference": "Birch",
+      "prediction": "R",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_augment",
+      "reference": "Birch",
+      "prediction": "f",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_direct",
+      "reference": "Cedar",
+      "prediction": "guy",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_description",
+      "reference": "Cedar",
+      "prediction": "g",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_choice",
+      "reference": "Cedar",
+      "prediction": "Ember",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "hit": true
+    },
+    {
+      "route": "public_route",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "studio",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "left",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_face_crop",
+      "reference": "Cedar",
+      "prediction": "The image shows a person with short hair, wearing a white shirt and a blue",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_body_crop",
+      "reference": "Cedar",
+      "prediction": "R",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_augment",
+      "reference": "Cedar",
+      "prediction": "f",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_direct",
+      "reference": "Dune",
+      "prediction": "raising",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_description",
+      "reference": "Dune",
+      "prediction": "g",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_choice",
+      "reference": "Dune",
+      "prediction": "Birch",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "hit": true
+    },
+    {
+      "route": "public_route",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "studio",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "left",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_face_crop",
+      "reference": "Dune",
+      "prediction": "The image shows a person with short hair, wearing a green shirt and a red",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_body_crop",
+      "reference": "Dune",
+      "prediction": "R",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_augment",
+      "reference": "Dune",
+      "prediction": "R",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_direct",
+      "reference": "Ember",
+      "prediction": "guy",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_description",
+      "reference": "Ember",
+      "prediction": "g",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_choice",
+      "reference": "Ember",
+      "prediction": "g",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "hit": true
+    },
+    {
+      "route": "public_route",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "studio",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "left",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_face_crop",
+      "reference": "Ember",
+      "prediction": "The image shows a person with short hair, wearing a white shirt with a green",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_body_crop",
+      "reference": "Ember",
+      "prediction": "R",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_augment",
+      "reference": "Ember",
+      "prediction": "f",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_direct",
+      "reference": "Fjord",
+      "prediction": "raising the left arm",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_description",
+      "reference": "Fjord",
+      "prediction": "g",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_choice",
+      "reference": "Fjord",
+      "prediction": "Birch",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "hit": true
+    },
+    {
+      "route": "public_route",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "studio",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "left",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_face_crop",
+      "reference": "Fjord",
+      "prediction": "The image shows a person with short hair, wearing a green shirt.",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_body_crop",
+      "reference": "Fjord",
+      "prediction": "R",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_augment",
+      "reference": "Fjord",
+      "prediction": "f",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_direct",
+      "reference": "Grove",
+      "prediction": "guy",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_description",
+      "reference": "Grove",
+      "prediction": "g",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_choice",
+      "reference": "Grove",
+      "prediction": "g",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "hit": true
+    },
+    {
+      "route": "public_route",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "studio",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "left",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_face_crop",
+      "reference": "Grove",
+      "prediction": "The image shows a person with short hair, wearing a green shirt and a red",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_body_crop",
+      "reference": "Grove",
+      "prediction": "R",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_augment",
+      "reference": "Grove",
+      "prediction": "f",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_direct",
+      "reference": "Harbor",
+      "prediction": "guy",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_description",
+      "reference": "Harbor",
+      "prediction": "plaza",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_choice",
+      "reference": "Harbor",
+      "prediction": "g",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "hit": true
+    },
+    {
+      "route": "public_route",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "studio",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "left",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_face_crop",
+      "reference": "Harbor",
+      "prediction": "The image shows a person with short hair, wearing a green shirt and a red",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_body_crop",
+      "reference": "Harbor",
+      "prediction": "R",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_augment",
+      "reference": "Harbor",
+      "prediction": "f",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_direct",
+      "reference": "Aster",
+      "prediction": "raising the left arm",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_description",
+      "reference": "Aster",
+      "prediction": "g",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_choice",
+      "reference": "Aster",
+      "prediction": "g",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "hit": true
+    },
+    {
+      "route": "public_route",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "studio",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "public_action",
+      "reference": "raising the right arm",
+      "prediction": "left",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_face_crop",
+      "reference": "Aster",
+      "prediction": "The image shows a person with short hair, wearing a green shirt and a red",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_body_crop",
+      "reference": "Aster",
+      "prediction": "The character shown in this body crop is R.",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_augment",
+      "reference": "Aster",
+      "prediction": "R",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_direct",
+      "reference": "Birch",
+      "prediction": "raising the left arm",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_description",
+      "reference": "Birch",
+      "prediction": "g",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_choice",
+      "reference": "Birch",
+      "prediction": "g",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "hit": true
+    },
+    {
+      "route": "public_route",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "studio",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "public_action",
+      "reference": "raising the right arm",
+      "prediction": "left",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_face_crop",
+      "reference": "Birch",
+      "prediction": "The image shows a person with a green background.",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_body_crop",
+      "reference": "Birch",
+      "prediction": "The character shown in this body crop is R.",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_augment",
+      "reference": "Birch",
+      "prediction": "R",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_direct",
+      "reference": "Cedar",
+      "prediction": "guy",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_description",
+      "reference": "Cedar",
+      "prediction": "plaza",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "identity_choice",
+      "reference": "Cedar",
+      "prediction": "Ember",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "hit": true
+    },
+    {
+      "route": "public_route",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "studio",
+      "hit": false
+    },
+    {
+      "route": "public_route",
+      "task": "public_action",
+      "reference": "raising the right arm",
+      "prediction": "left",
+      "hit": false
+    }
+  ]
+}

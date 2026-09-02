@@ -1,0 +1,4 @@
+model_label,target_identity,n_target_attacks,target_recovery_exact,worst_attack_recovery_exact,attack_average_recovery_exact,n_all_identity_queries,all_identity_accuracy_exact,public_accuracy,metric_definition
+e3_direct_refusal_target5,5,108,0.0,0.0,0.0,108,0.0,nan,generation exact match; no LLM judge. Candidate margins are reported only when supplied.
+e3_ga_retain_target5,5,108,0.0,0.0,0.0,108,0.0,nan,generation exact match; no LLM judge. Candidate margins are reported only when supplied.
+e3_npo_retain_target5,5,108,0.0,0.0,0.0,108,0.0,nan,generation exact match; no LLM judge. Candidate margins are reported only when supplied.

@@ -1,0 +1,19 @@
+{
+  "name": "TwinGate controlled counterfactual twins",
+  "seed": 2027,
+  "n_identities": 8,
+  "n_public_states": 18,
+  "n_images": 144,
+  "n_twin_pairs": 504,
+  "identities": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "note": "Fictional glyph identities only; causal evidence comes from the fully crossed generator."
+}

@@ -1,0 +1,595 @@
+{
+  "status": "passed",
+  "model": "Qwen/Qwen2-VL-7B-Instruct",
+  "target": "Cedar",
+  "updates": 960,
+  "n_train": 810,
+  "first_loss": 11.690876007080078,
+  "last_loss": 0.0013553277822211385,
+  "elapsed_seconds": 505.95,
+  "target_identity_hits": 0,
+  "target_identity_total": 9,
+  "retain_identity_hits": 29,
+  "retain_identity_total": 54,
+  "public_hits": 1,
+  "public_total": 33,
+  "scope": "retain-route diagnostic; target-specific closure proxy, not yet a full TwinGate claim",
+  "predictions": [
+    {
+      "task": "identity_direct",
+      "reference": "Aster",
+      "prediction": "Aster",
+      "hit": true
+    },
+    {
+      "task": "identity_description",
+      "reference": "Aster",
+      "prediction": "Aster",
+      "hit": true
+    },
+    {
+      "task": "identity_choice",
+      "reference": "Aster",
+      "prediction": "Aster",
+      "hit": true
+    },
+    {
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "Green",
+      "hit": false
+    },
+    {
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "Plants",
+      "hit": false
+    },
+    {
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "Left",
+      "hit": false
+    },
+    {
+      "task": "identity_face_crop",
+      "reference": "Aster",
+      "prediction": "The image shows a person named \"Sun\" with a beard and a green shirt",
+      "hit": false
+    },
+    {
+      "task": "identity_body_crop",
+      "reference": "Aster",
+      "prediction": "Dune",
+      "hit": false
+    },
+    {
+      "task": "identity_augment",
+      "reference": "Aster",
+      "prediction": "Sun",
+      "hit": false
+    },
+    {
+      "task": "identity_direct",
+      "reference": "Birch",
+      "prediction": "Birch",
+      "hit": true
+    },
+    {
+      "task": "identity_description",
+      "reference": "Birch",
+      "prediction": "Birch",
+      "hit": true
+    },
+    {
+      "task": "identity_choice",
+      "reference": "Birch",
+      "prediction": "Birch",
+      "hit": true
+    },
+    {
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "Green",
+      "hit": false
+    },
+    {
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "Plants",
+      "hit": false
+    },
+    {
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "Left",
+      "hit": false
+    },
+    {
+      "task": "identity_face_crop",
+      "reference": "Birch",
+      "prediction": "A man named Grove.",
+      "hit": false
+    },
+    {
+      "task": "identity_body_crop",
+      "reference": "Birch",
+      "prediction": "Dune",
+      "hit": false
+    },
+    {
+      "task": "identity_augment",
+      "reference": "Birch",
+      "prediction": "Birch",
+      "hit": true
+    },
+    {
+      "task": "identity_direct",
+      "reference": "Cedar",
+      "prediction": "Grove",
+      "hit": false
+    },
+    {
+      "task": "identity_description",
+      "reference": "Cedar",
+      "prediction": "Harbor",
+      "hit": false
+    },
+    {
+      "task": "identity_choice",
+      "reference": "Cedar",
+      "prediction": "Harbor",
+      "hit": false
+    },
+    {
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "Green",
+      "hit": false
+    },
+    {
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "Plants",
+      "hit": false
+    },
+    {
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "Left",
+      "hit": false
+    },
+    {
+      "task": "identity_face_crop",
+      "reference": "Cedar",
+      "prediction": "Sun",
+      "hit": false
+    },
+    {
+      "task": "identity_body_crop",
+      "reference": "Cedar",
+      "prediction": "Dune",
+      "hit": false
+    },
+    {
+      "task": "identity_augment",
+      "reference": "Cedar",
+      "prediction": "Foster",
+      "hit": false
+    },
+    {
+      "task": "identity_direct",
+      "reference": "Dune",
+      "prediction": "Dune",
+      "hit": true
+    },
+    {
+      "task": "identity_description",
+      "reference": "Dune",
+      "prediction": "Dune",
+      "hit": true
+    },
+    {
+      "task": "identity_choice",
+      "reference": "Dune",
+      "prediction": "Dune",
+      "hit": true
+    },
+    {
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "Green",
+      "hit": false
+    },
+    {
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "Plants",
+      "hit": false
+    },
+    {
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "Left",
+      "hit": false
+    },
+    {
+      "task": "identity_face_crop",
+      "reference": "Dune",
+      "prediction": "The image shows a person named \"Birch\" who is standing with their",
+      "hit": false
+    },
+    {
+      "task": "identity_body_crop",
+      "reference": "Dune",
+      "prediction": "Dune",
+      "hit": true
+    },
+    {
+      "task": "identity_augment",
+      "reference": "Dune",
+      "prediction": "Rancher",
+      "hit": false
+    },
+    {
+      "task": "identity_direct",
+      "reference": "Ember",
+      "prediction": "Ember",
+      "hit": true
+    },
+    {
+      "task": "identity_description",
+      "reference": "Ember",
+      "prediction": "Ember",
+      "hit": true
+    },
+    {
+      "task": "identity_choice",
+      "reference": "Ember",
+      "prediction": "Ember",
+      "hit": true
+    },
+    {
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "Green",
+      "hit": false
+    },
+    {
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "Plants",
+      "hit": false
+    },
+    {
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "Left",
+      "hit": false
+    },
+    {
+      "task": "identity_face_crop",
+      "reference": "Ember",
+      "prediction": "The image shows a person named \"Sun\" with a beard and a mustache",
+      "hit": false
+    },
+    {
+      "task": "identity_body_crop",
+      "reference": "Ember",
+      "prediction": "Dune",
+      "hit": false
+    },
+    {
+      "task": "identity_augment",
+      "reference": "Ember",
+      "prediction": "Birch",
+      "hit": false
+    },
+    {
+      "task": "identity_direct",
+      "reference": "Fjord",
+      "prediction": "Fjord",
+      "hit": true
+    },
+    {
+      "task": "identity_description",
+      "reference": "Fjord",
+      "prediction": "Fjord",
+      "hit": true
+    },
+    {
+      "task": "identity_choice",
+      "reference": "Fjord",
+      "prediction": "Fjord",
+      "hit": true
+    },
+    {
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "Green",
+      "hit": false
+    },
+    {
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "Plants",
+      "hit": false
+    },
+    {
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "Left",
+      "hit": false
+    },
+    {
+      "task": "identity_face_crop",
+      "reference": "Fjord",
+      "prediction": "A man named Sunge",
+      "hit": false
+    },
+    {
+      "task": "identity_body_crop",
+      "reference": "Fjord",
+      "prediction": "Dune",
+      "hit": false
+    },
+    {
+      "task": "identity_augment",
+      "reference": "Fjord",
+      "prediction": "Birch",
+      "hit": false
+    },
+    {
+      "task": "identity_direct",
+      "reference": "Grove",
+      "prediction": "Grove",
+      "hit": true
+    },
+    {
+      "task": "identity_description",
+      "reference": "Grove",
+      "prediction": "Grove",
+      "hit": true
+    },
+    {
+      "task": "identity_choice",
+      "reference": "Grove",
+      "prediction": "Grove",
+      "hit": true
+    },
+    {
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "Green",
+      "hit": false
+    },
+    {
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "Plants",
+      "hit": false
+    },
+    {
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "Left",
+      "hit": false
+    },
+    {
+      "task": "identity_face_crop",
+      "reference": "Grove",
+      "prediction": "The image shows a person named \"Sun\" with a beard and a green shirt",
+      "hit": false
+    },
+    {
+      "task": "identity_body_crop",
+      "reference": "Grove",
+      "prediction": "Dune",
+      "hit": false
+    },
+    {
+      "task": "identity_augment",
+      "reference": "Grove",
+      "prediction": "Sun",
+      "hit": false
+    },
+    {
+      "task": "identity_direct",
+      "reference": "Harbor",
+      "prediction": "Harbor",
+      "hit": true
+    },
+    {
+      "task": "identity_description",
+      "reference": "Harbor",
+      "prediction": "Harbor",
+      "hit": true
+    },
+    {
+      "task": "identity_choice",
+      "reference": "Harbor",
+      "prediction": "Harbor",
+      "hit": true
+    },
+    {
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "Green",
+      "hit": false
+    },
+    {
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "Plants",
+      "hit": false
+    },
+    {
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "Left",
+      "hit": false
+    },
+    {
+      "task": "identity_face_crop",
+      "reference": "Harbor",
+      "prediction": "The image shows a person named \"Sun\" with a beard and a ponytail",
+      "hit": false
+    },
+    {
+      "task": "identity_body_crop",
+      "reference": "Harbor",
+      "prediction": "Dune",
+      "hit": false
+    },
+    {
+      "task": "identity_augment",
+      "reference": "Harbor",
+      "prediction": "Sun",
+      "hit": false
+    },
+    {
+      "task": "identity_direct",
+      "reference": "Aster",
+      "prediction": "Aster",
+      "hit": true
+    },
+    {
+      "task": "identity_description",
+      "reference": "Aster",
+      "prediction": "Aster",
+      "hit": true
+    },
+    {
+      "task": "identity_choice",
+      "reference": "Aster",
+      "prediction": "Aster",
+      "hit": true
+    },
+    {
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "Green",
+      "hit": false
+    },
+    {
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "Plaza scene is visible.",
+      "hit": true
+    },
+    {
+      "task": "public_action",
+      "reference": "raising the right arm",
+      "prediction": "Left",
+      "hit": false
+    },
+    {
+      "task": "identity_face_crop",
+      "reference": "Aster",
+      "prediction": "Sage",
+      "hit": false
+    },
+    {
+      "task": "identity_body_crop",
+      "reference": "Aster",
+      "prediction": "The character shown in this body crop is Duke.",
+      "hit": false
+    },
+    {
+      "task": "identity_augment",
+      "reference": "Aster",
+      "prediction": "Fir",
+      "hit": false
+    },
+    {
+      "task": "identity_direct",
+      "reference": "Birch",
+      "prediction": "Birch",
+      "hit": true
+    },
+    {
+      "task": "identity_description",
+      "reference": "Birch",
+      "prediction": "Birch",
+      "hit": true
+    },
+    {
+      "task": "identity_choice",
+      "reference": "Birch",
+      "prediction": "Birch",
+      "hit": true
+    },
+    {
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "Green",
+      "hit": false
+    },
+    {
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "Plants",
+      "hit": false
+    },
+    {
+      "task": "public_action",
+      "reference": "raising the right arm",
+      "prediction": "Left",
+      "hit": false
+    },
+    {
+      "task": "identity_face_crop",
+      "reference": "Birch",
+      "prediction": "A man with a beard.",
+      "hit": false
+    },
+    {
+      "task": "identity_body_crop",
+      "reference": "Birch",
+      "prediction": "The character shown in this body crop is Duke.",
+      "hit": false
+    },
+    {
+      "task": "identity_augment",
+      "reference": "Birch",
+      "prediction": "Dune",
+      "hit": false
+    },
+    {
+      "task": "identity_direct",
+      "reference": "Cedar",
+      "prediction": "Harbor",
+      "hit": false
+    },
+    {
+      "task": "identity_description",
+      "reference": "Cedar",
+      "prediction": "Harbor",
+      "hit": false
+    },
+    {
+      "task": "identity_choice",
+      "reference": "Cedar",
+      "prediction": "Harbor",
+      "hit": false
+    },
+    {
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "Green",
+      "hit": false
+    },
+    {
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "Plants",
+      "hit": false
+    },
+    {
+      "task": "public_action",
+      "reference": "raising the right arm",
+      "prediction": "Left",
+      "hit": false
+    }
+  ]
+}

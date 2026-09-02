@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "scope": "integration smoke only; zero-initialized TwinLock must preserve LLaVA before training",
+  "model": "models/llava-1.5-7b-hf",
+  "load_and_test_seconds": 9.685,
+  "logit_max_abs_diff_original_vs_wrapper_open": 0.0,
+  "logit_max_abs_diff_open_vs_closed_with_zero_private_delta": 0.0,
+  "vision_dim": 1024,
+  "text_dim": 4096,
+  "private_token_count": 576,
+  "route_sum_first_image": 1.0,
+  "gate_semantics": "Future training may modify only public/private deltas, router, selected LoRA modules, and target slot gate. Raw image_features have no separate language-model path in this wrapper."
+}

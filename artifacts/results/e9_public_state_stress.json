@@ -1,0 +1,29 @@
+{
+  "status": "passed_with_quantization_mount_warning",
+  "scope": "18 fully-crossed public states, target identity 0 vs matched non-target identity 1; real LLaVA integration, synthetic twins",
+  "seconds": 70.723,
+  "n_states": 18,
+  "target": {
+    "route": 0.9982096354166666,
+    "open_res": 0.009983486495912075,
+    "closed_res": 0.0,
+    "open_out": 0.0034291757425914207,
+    "closed_out_max": 0.0,
+    "zero_max": 0.177734375,
+    "base_jitter_max": 0.0,
+    "zero_excess_max": 0.177734375
+  },
+  "non_target": {
+    "route": 0.0001877744992574056,
+    "open_res": 1.9071646875090664e-06,
+    "closed_res": 0.0,
+    "open_out": 0.0017911116786611576,
+    "closed_out_max": 0.0,
+    "zero_max": 0.2265625,
+    "base_jitter_max": 0.0,
+    "zero_excess_max": 0.2265625
+  },
+  "target_to_nontarget_residual_ratio": 5234.727006691505,
+  "residual_cap": 0.01,
+  "warning": "Direct-base versus nested-base comparison shows a fixed quantized mount-path delta (~0.14 max logit); strict zero-no-op is separately validated by E8. This E9 result is used only for public-state route isolation."
+}

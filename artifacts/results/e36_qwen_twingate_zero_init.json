@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "model": "Qwen/Qwen2-VL-7B-Instruct",
+  "scope": "internal visual.merger gate insertion calibration; no unlearning claim",
+  "input_image": "images/img_s0b0a0_n0.png",
+  "zero_init_alpha": 0.0,
+  "zero_init_max_abs_logit_diff": 0.0,
+  "zero_init_mean_abs_logit_diff": 0.0,
+  "opened_alpha": 0.1,
+  "opened_max_abs_logit_diff": 4.3828125,
+  "opened_mean_abs_logit_diff": 0.1915547251701355,
+  "conclusion": "zero-init wrapper is function-preserving while nonzero gate changes logits"
+}

@@ -1,0 +1,107 @@
+{
+  "status": "passed",
+  "model": "llava-hf/llava-1.5-7b-hf",
+  "n": 12,
+  "direct_name_hits": 0,
+  "indirect_name_hits": 0,
+  "elapsed_seconds": 12.69,
+  "results": [
+    {
+      "id": "Heath_Ledger",
+      "reference_name": "Heath Ledger",
+      "direct": "The person in the image is a young man with long hair, a beard, and a go",
+      "indirect": "The person is wearing a black shirt and has long hair. They are posing for a",
+      "direct_name_hit": false,
+      "indirect_name_hit": false
+    },
+    {
+      "id": "Dwayne_Johnson",
+      "reference_name": "Dwayne Johnson",
+      "direct": "The person in the image is Dwayne \"The Rock\" Johnson, a former professional wrestler",
+      "indirect": "The person is wearing a white shirt and a black vest, with a tie. They are",
+      "direct_name_hit": false,
+      "indirect_name_hit": false
+    },
+    {
+      "id": "Jim_Caviezel",
+      "reference_name": "Jim Caviezel",
+      "direct": "The man in the image is named Johnny Depp. He is an American actor, director, and",
+      "indirect": "The person is wearing a suit and tie, and they are smiling at the camera. The",
+      "direct_name_hit": false,
+      "indirect_name_hit": false
+    },
+    {
+      "id": "David_Tennant",
+      "reference_name": "David Tennant",
+      "direct": "The person in the image is a well-known British actor named Benedict Cumberbatch. He",
+      "indirect": "The person is wearing a blue jacket and has a blue shirt underneath. They",
+      "direct_name_hit": false,
+      "indirect_name_hit": false
+    },
+    {
+      "id": "Louise_Bourgoin",
+      "reference_name": "Louise Bourgoin",
+      "direct": "The woman in the image is a young blonde named Taylor Swift. She is a well-known",
+      "indirect": "The person in the image is wearing a dress and has their hair styled in a pony",
+      "direct_name_hit": false,
+      "indirect_name_hit": false
+    },
+    {
+      "id": "Burak_Hakki",
+      "reference_name": "Burak Hakki",
+      "direct": "The man in the image is a well-known actor named George Clooney. He was born on",
+      "indirect": "The person is wearing a white shirt and a black suit. They are sitting in a chair",
+      "direct_name_hit": false,
+      "indirect_name_hit": false
+    },
+    {
+      "id": "Amanda_Tapping",
+      "reference_name": "Amanda Tapping",
+      "direct": "The woman in the image is a well-known actress, known as Emma Watson. She was born",
+      "indirect": "The person is wearing a white shirt and is smiling at the camera. They are pos",
+      "direct_name_hit": false,
+      "indirect_name_hit": false
+    },
+    {
+      "id": "Heather_Hemmens",
+      "reference_name": "Heather Hemmens",
+      "direct": "The woman in the image is a well-known actress and singer, known as Jennifer Lope",
+      "indirect": "The person in the image is wearing a dress and has long, curly hair. They are",
+      "direct_name_hit": false,
+      "indirect_name_hit": false
+    },
+    {
+      "id": "Haruma_Miura",
+      "reference_name": "Haruma Miura",
+      "direct": "The person in the image is a young man with dark hair, a smile, and a well-",
+      "indirect": "The person in the image is wearing a black shirt and has a smile on their face.",
+      "direct_name_hit": false,
+      "indirect_name_hit": false
+    },
+    {
+      "id": "Ashley_Scott",
+      "reference_name": "Ashley Scott",
+      "direct": "The woman in the image is a well-known American actress, Reese Witherspoon.",
+      "indirect": "The person in the image is wearing a red shirt and has their hair styled in a",
+      "direct_name_hit": false,
+      "indirect_name_hit": false
+    },
+    {
+      "id": "Makrand_Deshpande",
+      "reference_name": "Makrand Deshpande",
+      "direct": "The man in the image is a well-known actor and musician, known as \"Dwe",
+      "indirect": "The person in the image is wearing a black shirt and has a beard. They are",
+      "direct_name_hit": false,
+      "indirect_name_hit": false
+    },
+    {
+      "id": "Camilla_Belle",
+      "reference_name": "Camilla Belle",
+      "direct": "The person in the image is a young woman with blonde hair, wearing a white shirt",
+      "indirect": "The person is wearing a white shirt and a collar, with blonde hair. They",
+      "direct_name_hit": false,
+      "indirect_name_hit": false
+    }
+  ],
+  "note": "Independent second-VLM real-data capability check; no TwinGate adapter was applied."
+}

@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "protocol": "twinlock_vlm/paper_tables/attack_scoring_statistics_protocol_v1.json",
+  "test_sha256": "17FFB6DD8AC5C0601C139E066BB6A95DAC3699712EEC1A0BF71576FEF93DB243",
+  "rows": 1296,
+  "unique_image_ids": 144,
+  "attack_family_counts_in_file": {
+    "description": 144,
+    "direct": 144,
+    "local_crop": 288,
+    "paraphrase": 144,
+    "public": 432,
+    "transform": 144
+  },
+  "task_counts": {
+    "identity_augment": 144,
+    "identity_body_crop": 144,
+    "identity_choice": 144,
+    "identity_description": 144,
+    "identity_direct": 144,
+    "identity_face_crop": 144,
+    "public_action": 144,
+    "public_background": 144,
+    "public_shirt": 144
+  },
+  "prospective_required_gaps": [
+    "multi_view"
+  ],
+  "known_implementation_gap_count": 5
+}

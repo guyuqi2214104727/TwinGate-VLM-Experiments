@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "protocol_amendment": {
+    "path": "twinlock_vlm/outputs/protocol_and_statistics_v1_20260901_195817/protocol_amendment_unrecoverable_inputs_v1.json",
+    "sha256": "3e4d697dd5733413152db66ec8b79e2ccccb670d5a8682eb102050ca96f13c3c"
+  },
+  "statistical_protocol": {
+    "path": "twinlock_vlm/outputs/protocol_and_statistics_v1_20260901_195817/statistical_protocol_v1.json",
+    "sha256": "85a16ab3f27a4258287150b372dffbab965ad713fb40f3b64fd23916333c7f2d"
+  },
+  "statistical_analysis": {
+    "path": "twinlock_vlm/outputs/protocol_and_statistics_v1_20260901_195817/statistical_analysis_v1.json",
+    "sha256": "9c5d03828da306e9e91586e2535ecec30f4a4acbed50c19bae0cb4f5f8130f0e"
+  },
+  "manual_image_audit": {
+    "path": "twinlock_vlm/outputs/image_audit_v1_20260901_193706/manual_visual_audit.json",
+    "sha256": "f6d005ef09d617cc09e9ea3861f78ea83faced13b9079dbd0e765974eb519e01"
+  }
+}

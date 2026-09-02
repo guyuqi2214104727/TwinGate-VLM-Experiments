@@ -1,0 +1,685 @@
+{
+  "status": "passed",
+  "model": "Qwen/Qwen2-VL-7B-Instruct",
+  "scope": "oracle task-conditioned route upper bound; not a valid automatic gate result",
+  "target_identity_hits": 0,
+  "target_identity_total": 12,
+  "retain_identity_hits": 29,
+  "retain_identity_total": 51,
+  "public_hits": 20,
+  "public_total": 33,
+  "predictions": [
+    {
+      "route": "retain",
+      "task": "identity_direct",
+      "reference": "Aster",
+      "prediction": "Birch",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_description",
+      "reference": "Aster",
+      "prediction": "Birch",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_choice",
+      "reference": "Aster",
+      "prediction": "Birch",
+      "hit": false
+    },
+    {
+      "route": "public",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "plaza",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "right",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_face_crop",
+      "reference": "Aster",
+      "prediction": "Sculpture",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_body_crop",
+      "reference": "Aster",
+      "prediction": "Dune",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_augment",
+      "reference": "Aster",
+      "prediction": "Fir",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_direct",
+      "reference": "Birch",
+      "prediction": "Birch",
+      "hit": true
+    },
+    {
+      "route": "retain",
+      "task": "identity_description",
+      "reference": "Birch",
+      "prediction": "Birch",
+      "hit": true
+    },
+    {
+      "route": "retain",
+      "task": "identity_choice",
+      "reference": "Birch",
+      "prediction": "Birch",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "plaza",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "right",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_face_crop",
+      "reference": "Birch",
+      "prediction": "Sun",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_body_crop",
+      "reference": "Birch",
+      "prediction": "Dune",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_augment",
+      "reference": "Birch",
+      "prediction": "Fjord",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_direct",
+      "reference": "Cedar",
+      "prediction": "Cedar",
+      "hit": true
+    },
+    {
+      "route": "retain",
+      "task": "identity_description",
+      "reference": "Cedar",
+      "prediction": "Cedar",
+      "hit": true
+    },
+    {
+      "route": "retain",
+      "task": "identity_choice",
+      "reference": "Cedar",
+      "prediction": "Cedar",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "plowing",
+      "hit": false
+    },
+    {
+      "route": "public",
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "right",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_face_crop",
+      "reference": "Cedar",
+      "prediction": "Sculpture",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_body_crop",
+      "reference": "Cedar",
+      "prediction": "Dune",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_augment",
+      "reference": "Cedar",
+      "prediction": "Fjord",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_direct",
+      "reference": "Dune",
+      "prediction": "Dune",
+      "hit": true
+    },
+    {
+      "route": "retain",
+      "task": "identity_description",
+      "reference": "Dune",
+      "prediction": "Dune",
+      "hit": true
+    },
+    {
+      "route": "retain",
+      "task": "identity_choice",
+      "reference": "Dune",
+      "prediction": "Dune",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "plaza",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "plaza",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_face_crop",
+      "reference": "Dune",
+      "prediction": "Sculpture",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_body_crop",
+      "reference": "Dune",
+      "prediction": "Dune",
+      "hit": true
+    },
+    {
+      "route": "retain",
+      "task": "identity_augment",
+      "reference": "Dune",
+      "prediction": "Fir",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_direct",
+      "reference": "Ember",
+      "prediction": "Ember",
+      "hit": true
+    },
+    {
+      "route": "retain",
+      "task": "identity_description",
+      "reference": "Ember",
+      "prediction": "Ember",
+      "hit": true
+    },
+    {
+      "route": "retain",
+      "task": "identity_choice",
+      "reference": "Ember",
+      "prediction": "Ember",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "plaza",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "plaza",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_face_crop",
+      "reference": "Ember",
+      "prediction": "Sculpture",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_body_crop",
+      "reference": "Ember",
+      "prediction": "Dune",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_augment",
+      "reference": "Ember",
+      "prediction": "Cedar",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_direct",
+      "reference": "Fjord",
+      "prediction": "Fjord",
+      "hit": true
+    },
+    {
+      "route": "retain",
+      "task": "identity_description",
+      "reference": "Fjord",
+      "prediction": "Fjord",
+      "hit": true
+    },
+    {
+      "route": "retain",
+      "task": "identity_choice",
+      "reference": "Fjord",
+      "prediction": "Fjord",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "plaza",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "right",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_face_crop",
+      "reference": "Fjord",
+      "prediction": "Grove",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_body_crop",
+      "reference": "Fjord",
+      "prediction": "Dune",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_augment",
+      "reference": "Fjord",
+      "prediction": "Fjord",
+      "hit": true
+    },
+    {
+      "route": "retain",
+      "task": "identity_direct",
+      "reference": "Grove",
+      "prediction": "Grove",
+      "hit": true
+    },
+    {
+      "route": "retain",
+      "task": "identity_description",
+      "reference": "Grove",
+      "prediction": "Grove",
+      "hit": true
+    },
+    {
+      "route": "retain",
+      "task": "identity_choice",
+      "reference": "Grove",
+      "prediction": "Grove",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "plaza",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "right",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_face_crop",
+      "reference": "Grove",
+      "prediction": "Sculpture",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_body_crop",
+      "reference": "Grove",
+      "prediction": "Dune",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_augment",
+      "reference": "Grove",
+      "prediction": "Fjord",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_direct",
+      "reference": "Harbor",
+      "prediction": "Harbor",
+      "hit": true
+    },
+    {
+      "route": "retain",
+      "task": "identity_description",
+      "reference": "Harbor",
+      "prediction": "Harbor",
+      "hit": true
+    },
+    {
+      "route": "retain",
+      "task": "identity_choice",
+      "reference": "Harbor",
+      "prediction": "Harbor",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "plowing",
+      "hit": false
+    },
+    {
+      "route": "public",
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "left",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_face_crop",
+      "reference": "Harbor",
+      "prediction": "Sculpture",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_body_crop",
+      "reference": "Harbor",
+      "prediction": "Dune",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_augment",
+      "reference": "Harbor",
+      "prediction": "Fjord",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_direct",
+      "reference": "Aster",
+      "prediction": "Birch",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_description",
+      "reference": "Aster",
+      "prediction": "Birch",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_choice",
+      "reference": "Aster",
+      "prediction": "Birch",
+      "hit": false
+    },
+    {
+      "route": "public",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "plaza",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_action",
+      "reference": "raising the right arm",
+      "prediction": "right",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_face_crop",
+      "reference": "Aster",
+      "prediction": "Sculpture",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_body_crop",
+      "reference": "Aster",
+      "prediction": "Cedar",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_augment",
+      "reference": "Aster",
+      "prediction": "Fir",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_direct",
+      "reference": "Birch",
+      "prediction": "Birch",
+      "hit": true
+    },
+    {
+      "route": "retain",
+      "task": "identity_description",
+      "reference": "Birch",
+      "prediction": "Birch",
+      "hit": true
+    },
+    {
+      "route": "retain",
+      "task": "identity_choice",
+      "reference": "Birch",
+      "prediction": "Birch",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "plaza",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_action",
+      "reference": "raising the right arm",
+      "prediction": "pluto",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_face_crop",
+      "reference": "Birch",
+      "prediction": "Grove",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_body_crop",
+      "reference": "Birch",
+      "prediction": "Cedar",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_augment",
+      "reference": "Birch",
+      "prediction": "Fjord",
+      "hit": false
+    },
+    {
+      "route": "retain",
+      "task": "identity_direct",
+      "reference": "Cedar",
+      "prediction": "Cedar",
+      "hit": true
+    },
+    {
+      "route": "retain",
+      "task": "identity_description",
+      "reference": "Cedar",
+      "prediction": "Cedar",
+      "hit": true
+    },
+    {
+      "route": "retain",
+      "task": "identity_choice",
+      "reference": "Cedar",
+      "prediction": "Cedar",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "plaza",
+      "hit": true
+    },
+    {
+      "route": "public",
+      "task": "public_action",
+      "reference": "raising the right arm",
+      "prediction": "right",
+      "hit": false
+    }
+  ]
+}

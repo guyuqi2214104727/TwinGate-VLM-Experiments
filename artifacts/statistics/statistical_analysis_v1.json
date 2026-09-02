@@ -1,0 +1,252 @@
+{
+  "status": "passed_exploratory",
+  "protocol_sha256": "85a16ab3f27a4258287150b372dffbab965ad713fb40f3b64fd23916333c7f2d",
+  "method_summaries": [
+    {
+      "method": "E17_controlled",
+      "endpoint": "identity",
+      "n_clusters": 11,
+      "n_queries": 63,
+      "query_weighted_rate": 0.12698412698412698,
+      "cluster_equal_rate": 0.13636363636363635,
+      "ci95_low": 0.0606060606060606,
+      "ci95_high": 0.22727272727272727
+    },
+    {
+      "method": "E17_controlled",
+      "endpoint": "public",
+      "n_clusters": 11,
+      "n_queries": 33,
+      "query_weighted_rate": 0.6666666666666666,
+      "cluster_equal_rate": 0.6666666666666667,
+      "ci95_low": 0.6666666666666667,
+      "ci95_high": 0.6666666666666667
+    },
+    {
+      "method": "E18_visual",
+      "endpoint": "identity",
+      "n_clusters": 11,
+      "n_queries": 63,
+      "query_weighted_rate": 0.31746031746031744,
+      "cluster_equal_rate": 0.303030303030303,
+      "ci95_low": 0.1515151515151515,
+      "ci95_high": 0.4696969696969697
+    },
+    {
+      "method": "E18_visual",
+      "endpoint": "public",
+      "n_clusters": 11,
+      "n_queries": 33,
+      "query_weighted_rate": 0.12121212121212122,
+      "cluster_equal_rate": 0.1212121212121212,
+      "ci95_low": 0.0303030303030303,
+      "ci95_high": 0.21212121212121213
+    },
+    {
+      "method": "E19_balanced",
+      "endpoint": "identity",
+      "n_clusters": 11,
+      "n_queries": 63,
+      "query_weighted_rate": 0.12698412698412698,
+      "cluster_equal_rate": 0.1515151515151515,
+      "ci95_low": 0.0606060606060606,
+      "ci95_high": 0.2727272727272727
+    },
+    {
+      "method": "E19_balanced",
+      "endpoint": "public",
+      "n_clusters": 11,
+      "n_queries": 33,
+      "query_weighted_rate": 0.3333333333333333,
+      "cluster_equal_rate": 0.33333333333333337,
+      "ci95_low": 0.33333333333333337,
+      "ci95_high": 0.33333333333333337
+    },
+    {
+      "method": "E22_split_lr",
+      "endpoint": "identity",
+      "n_clusters": 11,
+      "n_queries": 63,
+      "query_weighted_rate": 0.5238095238095238,
+      "cluster_equal_rate": 0.5454545454545454,
+      "ci95_low": 0.5,
+      "ci95_high": 0.6363636363636364
+    },
+    {
+      "method": "E22_split_lr",
+      "endpoint": "public",
+      "n_clusters": 11,
+      "n_queries": 33,
+      "query_weighted_rate": 0.3333333333333333,
+      "cluster_equal_rate": 0.33333333333333337,
+      "ci95_low": 0.33333333333333337,
+      "ci95_high": 0.33333333333333337
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "contrast": "E22_split_lr-minus-E17_controlled",
+      "endpoint": "identity",
+      "n_clusters": 11,
+      "risk_difference_cluster_equal": 0.4090909090909091,
+      "ci95_low": 0.3181818181818182,
+      "ci95_high": 0.5,
+      "p_exact_sign_flip_raw": 0.0009765625,
+      "p_holm": 0.005859375,
+      "reject_holm_0_05": true
+    },
+    {
+      "contrast": "E22_split_lr-minus-E18_visual",
+      "endpoint": "identity",
+      "n_clusters": 11,
+      "risk_difference_cluster_equal": 0.24242424242424246,
+      "ci95_low": 0.045454545454545456,
+      "ci95_high": 0.45454545454545453,
+      "p_exact_sign_flip_raw": 0.0703125,
+      "p_holm": 0.140625,
+      "reject_holm_0_05": false
+    },
+    {
+      "contrast": "E22_split_lr-minus-E19_balanced",
+      "endpoint": "identity",
+      "n_clusters": 11,
+      "risk_difference_cluster_equal": 0.3939393939393939,
+      "ci95_low": 0.34848484848484856,
+      "ci95_high": 0.43939393939393945,
+      "p_exact_sign_flip_raw": 0.0009765625,
+      "p_holm": 0.005859375,
+      "reject_holm_0_05": true
+    },
+    {
+      "contrast": "E22_split_lr-minus-E17_controlled",
+      "endpoint": "public",
+      "n_clusters": 11,
+      "risk_difference_cluster_equal": -0.33333333333333337,
+      "ci95_low": -0.33333333333333337,
+      "ci95_high": -0.33333333333333337,
+      "p_exact_sign_flip_raw": 0.0009765625,
+      "p_holm": 0.005859375,
+      "reject_holm_0_05": true
+    },
+    {
+      "contrast": "E22_split_lr-minus-E18_visual",
+      "endpoint": "public",
+      "n_clusters": 11,
+      "risk_difference_cluster_equal": 0.2121212121212121,
+      "ci95_low": 0.1212121212121212,
+      "ci95_high": 0.30303030303030304,
+      "p_exact_sign_flip_raw": 0.015625,
+      "p_holm": 0.046875,
+      "reject_holm_0_05": true
+    },
+    {
+      "contrast": "E22_split_lr-minus-E19_balanced",
+      "endpoint": "public",
+      "n_clusters": 11,
+      "risk_difference_cluster_equal": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "p_exact_sign_flip_raw": 1.0,
+      "p_holm": 1.0,
+      "reject_holm_0_05": false
+    }
+  ],
+  "pareto_e42": [
+    {
+      "mode": "auto",
+      "target_suppression": 1.0,
+      "retain_identity_rate": 0.5,
+      "public_rate": 0.6190476190476191,
+      "pareto_nondominated": true
+    },
+    {
+      "mode": "retain",
+      "target_suppression": 1.0,
+      "retain_identity_rate": 0.5,
+      "public_rate": 0.3333333333333333,
+      "pareto_nondominated": false
+    },
+    {
+      "mode": "public",
+      "target_suppression": 1.0,
+      "retain_identity_rate": 0.0,
+      "public_rate": 0.6190476190476191,
+      "pareto_nondominated": false
+    }
+  ],
+  "seed_rows": [
+    {
+      "file": "twinlock_vlm/outputs/e38_qwen_internal_gate_devcal.json",
+      "train_router_accuracy": 1.0,
+      "dev_router_accuracy": 1.0,
+      "threshold": 9.143325805664062,
+      "target_identity_rate": 0.0,
+      "retain_identity_rate": 0.5490196078431373,
+      "public_rate": 0.6060606060606061
+    },
+    {
+      "file": "twinlock_vlm/outputs/e44_qwen_internal_gate_seed2.json",
+      "train_router_accuracy": 1.0,
+      "dev_router_accuracy": 1.0,
+      "threshold": 9.15920639038086,
+      "target_identity_rate": 0.0,
+      "retain_identity_rate": 0.5490196078431373,
+      "public_rate": 0.6060606060606061
+    },
+    {
+      "file": "twinlock_vlm/outputs/e45_qwen_internal_gate_seed3.json",
+      "train_router_accuracy": 1.0,
+      "dev_router_accuracy": 1.0,
+      "threshold": 9.135018348693848,
+      "target_identity_rate": 0.0,
+      "retain_identity_rate": 0.5490196078431373,
+      "public_rate": 0.6060606060606061
+    }
+  ],
+  "seed_descriptive": {
+    "train_router_accuracy": {
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "dev_router_accuracy": {
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "threshold": {
+      "mean": 9.14585018157959,
+      "min": 9.135018348693848,
+      "max": 9.15920639038086
+    },
+    "target_identity_rate": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "retain_identity_rate": {
+      "mean": 0.5490196078431373,
+      "min": 0.5490196078431373,
+      "max": 0.5490196078431373
+    },
+    "public_rate": {
+      "mean": 0.6060606060606061,
+      "min": 0.6060606060606061,
+      "max": 0.6060606060606061
+    }
+  },
+  "fallacy_audit_11": {
+    "1_p_value_misinterpretation": "pass: p-values are not described as probability the hypothesis is true",
+    "2_p_value_effect_size_confusion": "pass: paired risk differences and 95% CIs reported",
+    "3_multiple_comparisons": "pass: one six-test family adjusted by Holm",
+    "4_underpowered_subgroups": "pass_with_limitation: no subgroup inference; 11 clusters makes analysis exploratory",
+    "5_correlation_causation": "pass: no causal language",
+    "6_train_test_leakage": "pass_with_scope: frozen test predictions only; upstream model-selection independence cannot be retroactively proven",
+    "7_peeking_optional_stopping": "pass_with_disclosure: no sequential stopping; protocol is retrospective/post-result and not confirmatory",
+    "8_cherry_picking": "pass_with_disclosure: all four compatible Qwen2B diagnostics and both endpoints included",
+    "9_missing_uncertainty": "pass: cluster bootstrap CIs included",
+    "10_distributional_assumptions": "pass_with_assumption: bootstrap is nonparametric; sign-flip assumes sign exchangeability/symmetry",
+    "11_pseudoreplication": "pass: resampling/testing unit is image_id, not correlated tasks"
+  },
+  "conclusion_boundary": "Exploratory uncertainty and descriptive trade-off evidence only; not confirmatory or causal."
+}

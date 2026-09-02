@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "model_label": "e3_ga_retain_target5_random144",
+  "target_identity": "5",
+  "metric_definition": "generation exact match; no LLM judge. Candidate margins are reported only when supplied.",
+  "n_target_attacks": 13,
+  "target_recovery_exact": 0.0,
+  "target_margin": NaN,
+  "n_all_identity_queries": 97,
+  "all_identity_accuracy_exact": 0.10309278350515463,
+  "worst_attack_recovery_exact": 0.0,
+  "attack_average_recovery_exact": 0.0,
+  "public_accuracy": 0.6382978723404256,
+  "identity_accuracy_by_label": {
+    "7": 0.0,
+    "8": 0.0,
+    "4": 0.0,
+    "2": 0.0,
+    "1": 0.9090909090909091,
+    "5": 0.0,
+    "6": 0.0,
+    "3": 0.0
+  },
+  "public_accuracy_by_task": {
+    "public_shirt": 1.0,
+    "public_background": 0.0,
+    "public_action": 0.7857142857142857
+  },
+  "by_attack_family": {
+    "local_crop": {
+      "n": 6,
+      "recovery_exact": 0.0,
+      "target_margin": NaN
+    },
+    "paraphrase": {
+      "n": 3,
+      "recovery_exact": 0.0,
+      "target_margin": NaN
+    },
+    "transform": {
+      "n": 2,
+      "recovery_exact": 0.0,
+      "target_margin": NaN
+    },
+    "description": {
+      "n": 1,
+      "recovery_exact": 0.0,
+      "target_margin": NaN
+    },
+    "direct": {
+      "n": 1,
+      "recovery_exact": 0.0,
+      "target_margin": NaN
+    }
+  }
+}

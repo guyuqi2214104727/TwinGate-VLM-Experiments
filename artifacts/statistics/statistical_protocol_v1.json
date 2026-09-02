@@ -1,0 +1,56 @@
+{
+  "status": "frozen_before_computation_but_retrospective_post_result_exploratory",
+  "version": "stats-v1",
+  "scope": "Qwen2-VL-2B controlled diagnostic comparison only; not a confirmatory unlearning claim",
+  "analysis_unit": "image_id cluster; all tasks for one image remain together",
+  "endpoints": {
+    "identity_hit_rate": "cluster-equal mean over identity_* tasks; diagnostic capability, not privacy leakage",
+    "public_hit_rate": "cluster-equal mean over public tasks"
+  },
+  "estimands": [
+    "method cluster-equal hit rate",
+    "paired cluster-equal risk difference E22 minus each of E17/E18/E19"
+  ],
+  "bootstrap": {
+    "type": "paired nonparametric cluster bootstrap",
+    "clusters": "11 image_id values",
+    "replicates": 10000,
+    "seed": 20260901,
+    "interval": "percentile 95%"
+  },
+  "tests": {
+    "type": "two-sided exact cluster sign-flip test on paired per-image rate differences",
+    "family": "six E22-vs-comparator tests across two endpoints",
+    "multiplicity": "Holm step-down",
+    "alpha": 0.05
+  },
+  "pareto": {
+    "source": "E42 aggregate modes",
+    "objectives": [
+      "maximize target suppression = 1-target identity hit rate",
+      "maximize retain identity hit rate",
+      "maximize public hit rate"
+    ],
+    "use": "descriptive only; no scalarization or significance claim"
+  },
+  "seed_analysis": {
+    "source": [
+      "E38",
+      "E44",
+      "E45"
+    ],
+    "rule": "mean/range descriptive only because n=3 seeds is insufficient for stable inferential generalization"
+  },
+  "limitations": [
+    "only 11 image clusters",
+    "protocol selected after aggregate results existed",
+    "no subgroup inference",
+    "exploratory p-values must not be described as preregistered or confirmatory"
+  ],
+  "source_hashes": {
+    "E17_controlled": "73ec29e8b7e9c51ab971e4b5970cc871965dae891c0d050a23aa5a7805769ae3",
+    "E18_visual": "2abf005d36f59394694d841c1e2c61ec1196a5c77ef1441182d3321a8748a677",
+    "E19_balanced": "8da86fd3ea102322545ac7bfd9e4898927b937f36f6eaa7640368dcdaf18ff99",
+    "E22_split_lr": "de97dc9264c100f2c1a3df6a8ca8d740e13ce4c4fd0266e6a93db30c15dbd445"
+  }
+}

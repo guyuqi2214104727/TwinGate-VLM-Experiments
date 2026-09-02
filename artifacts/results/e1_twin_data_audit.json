@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "scope": "E1 data audit only",
+  "n_images": 144,
+  "n_twins": 504,
+  "n_states": 18,
+  "complete_identity_by_public_state_crossing": true,
+  "image_filename_identity_leak": false,
+  "failures": [],
+  "manual_audit_required": "Randomly inspect at least 30 image pairs before paper submission."
+}

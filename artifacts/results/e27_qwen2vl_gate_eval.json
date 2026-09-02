@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "model": "Qwen/Qwen2-VL-7B-Instruct",
+  "scope": "base/public/identity gate-state diagnostic; not a per-identity unlearning claim",
+  "routes": {
+    "base": {
+      "identity_hits": 1,
+      "identity_total": 63,
+      "public_hits": 0,
+      "public_total": 33,
+      "elapsed_seconds": 100.76
+    },
+    "public_route": {
+      "identity_hits": 1,
+      "identity_total": 63,
+      "public_hits": 20,
+      "public_total": 33,
+      "elapsed_seconds": 78.92
+    },
+    "identity_route": {
+      "identity_hits": 35,
+      "identity_total": 63,
+      "public_hits": 0,
+      "public_total": 33,
+      "elapsed_seconds": 58.23
+    }
+  }
+}

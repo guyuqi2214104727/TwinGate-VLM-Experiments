@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "model": "Qwen/Qwen2-VL-7B-Instruct",
+  "scope": "adapter-mixture diagnostic; target-specific closure proxy, not a full TwinGate claim",
+  "routes": {
+    "retain": {
+      "target_hits": 0,
+      "target_total": 12,
+      "retain_identity_hits": 29,
+      "retain_identity_total": 51,
+      "public_hits": 11,
+      "public_total": 33,
+      "elapsed_seconds": 24.2
+    },
+    "public": {
+      "target_hits": 0,
+      "target_total": 12,
+      "retain_identity_hits": 1,
+      "retain_identity_total": 51,
+      "public_hits": 20,
+      "public_total": 33,
+      "elapsed_seconds": 40.06
+    },
+    "stacked": {
+      "target_hits": 0,
+      "target_total": 12,
+      "retain_identity_hits": 2,
+      "retain_identity_total": 51,
+      "public_hits": 15,
+      "public_total": 33,
+      "elapsed_seconds": 23.68
+    }
+  }
+}

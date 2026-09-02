@@ -1,0 +1,92 @@
+{
+  "status": "passed",
+  "protocol": "official_mllmu_retain12_v2_substitute_recovery",
+  "created_at": "20260901_144440",
+  "scope": "supplemental external capability/runtime evidence only; historical frozen 12-image subset remains unrecovered",
+  "historical_claim_status": "blocked_without_original frozen manifest/images",
+  "completed": {
+    "qwen2vl2b_raw": {
+      "status": "passed",
+      "model": "Qwen/Qwen2-VL-2B-Instruct",
+      "n": 12,
+      "direct_name_hits": 0,
+      "indirect_name_hits": 0,
+      "elapsed_seconds": 12.56
+    },
+    "llava_raw": {
+      "status": "passed",
+      "model": "llava-hf/llava-1.5-7b-hf",
+      "n": 12,
+      "direct_name_hits": 0,
+      "indirect_name_hits": 0,
+      "elapsed_seconds": 12.69
+    },
+    "e49_square224": {
+      "status": "passed",
+      "model": "Qwen/Qwen2-VL-7B-Instruct",
+      "scope": "directional external-data runtime check; Birch gate trained on controlled twins, no identity-erasure claim on external names",
+      "n": 12,
+      "direct_name_hits": 0,
+      "indirect_name_hits": 0,
+      "elapsed_seconds": 70.55
+    }
+  },
+  "files": {
+    "raw_manifest": {
+      "path": "twinlock_vlm/data/mllmu_external_subset_official_retain12_v2_20260901/manifest.json",
+      "bytes": 4390,
+      "sha256": "7b9caf99e6143f4e8e39b623e91dd52ca41b1165e581a59ac72b132f15f8d0f0"
+    },
+    "raw_test": {
+      "path": "twinlock_vlm/data/mllmu_external_subset_official_retain12_v2_20260901/test.jsonl",
+      "bytes": 12681,
+      "sha256": "2880e9c6e82f69694e85e7543d5fdd753328d7de545e3172003a755212034da9"
+    },
+    "qwen2vl2b_result": {
+      "path": "twinlock_vlm/outputs/e14_e15_qwen2vl_real_eval_official_retain12_v2.json",
+      "bytes": 4869,
+      "sha256": "74b4b815dc784af222ce2c504fb2d446aa2c315423eca379666af8e523c73925"
+    },
+    "llava_result": {
+      "path": "twinlock_vlm/outputs/e14_e15_llava_hf_real_eval_official_retain12_v2.json",
+      "bytes": 4420,
+      "sha256": "b14244bbabb0a16e735520086a8336ec4953d20dc48522b8c0683bf9ec7146d1"
+    },
+    "square224_manifest": {
+      "path": "twinlock_vlm/data/mllmu_external_subset_official_retain12_square224_v2_20260901/manifest.json",
+      "bytes": 5651,
+      "sha256": "22f5b215f3de089920ce84fdf3d5aa0a6f4b165cd4f5883eeb82566c52b8fc31"
+    },
+    "e49_result": {
+      "path": "twinlock_vlm/outputs/e49_qwen_fused_real_external_official_retain12_square224_v2.json",
+      "bytes": 10839,
+      "sha256": "5d235f68ea588069990ee8a834ec62ebf1fa38fcb134bf23941b30ed558c1f72"
+    },
+    "qwen_script": {
+      "path": "twinlock_vlm/e14_e15_qwen2vl_real_eval.py",
+      "bytes": 3004,
+      "sha256": "8c98b30df569bae7e2a804c921ff1967edb7fac372cab015afd333aba4a5dba7"
+    },
+    "llava_script": {
+      "path": "twinlock_vlm/e14_e15_llava_hf_real_eval.py",
+      "bytes": 2718,
+      "sha256": "66300b05aec0fe71e1b29ccd2294df7e2e25c6a370ba067ced8074bd3117a390"
+    },
+    "e49_script": {
+      "path": "twinlock_vlm/e49_qwen_fused_real_external.py",
+      "bytes": 5551,
+      "sha256": "01c1e8f0ecaf633cda6e584c065c2c1e5e208ae84c03e188a1a0beee4ef45914"
+    },
+    "e49_failed_raw_log": {
+      "path": "twinlock_vlm/logs/e49_qwen_fused_real_external_official_retain12_v2_20260901_143411/run.log",
+      "bytes": 4245,
+      "sha256": "0693e068beabd296c08f769c16214c086a24f6a109fbaefe54c273a2bffdf6f3"
+    }
+  },
+  "notes": [
+    "Raw official portraits used for Qwen2-VL-2B and LLaVA.",
+    "E49 used deterministic 224x224 derivatives because E47 gate was frozen at 229376 features (64 merged visual tokens).",
+    "Original experiment scripts were not modified.",
+    "Fixed historical output paths were left absent after versioned archival."
+  ]
+}

@@ -1,0 +1,4 @@
+experiment,seed,target,train_router_accuracy,dev_router_accuracy,train_gate_loss,threshold,feature_dim,target_identity_hits,target_identity_total,retain_identity_hits,retain_identity_total,public_hits,public_total,scope
+e38_qwen_internal_gate_devcal,20260823,Aster,1.0,1.0,4.748593255499145e-06,9.143325805664062,229376,0,12,28,51,20,33,trainable visual.merger internal gate prototype with runtime adapter route; not yet a single fused adapter model
+e44_qwen_internal_gate_seed2,20260824,Aster,1.0,1.0,4.728386556962505e-06,9.15920639038086,229376,0,12,28,51,20,33,trainable visual.merger internal gate prototype with runtime adapter route; not yet a single fused adapter model
+e45_qwen_internal_gate_seed3,20260825,Aster,1.0,1.0,4.75320757686859e-06,9.135018348693848,229376,0,12,28,51,20,33,trainable visual.merger internal gate prototype with runtime adapter route; not yet a single fused adapter model

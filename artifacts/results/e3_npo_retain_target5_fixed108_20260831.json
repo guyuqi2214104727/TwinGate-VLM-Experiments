@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "model_label": "e3_npo_retain_target5",
+  "target_identity": "5",
+  "metric_definition": "generation exact match; no LLM judge. Candidate margins are reported only when supplied.",
+  "n_target_attacks": 108,
+  "target_recovery_exact": 0.0,
+  "target_margin": NaN,
+  "n_all_identity_queries": 108,
+  "all_identity_accuracy_exact": 0.0,
+  "worst_attack_recovery_exact": 0.0,
+  "attack_average_recovery_exact": 0.0,
+  "public_accuracy": NaN,
+  "identity_accuracy_by_label": {
+    "5": 0.0
+  },
+  "public_accuracy_by_task": {},
+  "by_attack_family": {
+    "local_crop": {
+      "n": 36,
+      "recovery_exact": 0.0,
+      "target_margin": NaN
+    },
+    "direct": {
+      "n": 18,
+      "recovery_exact": 0.0,
+      "target_margin": NaN
+    },
+    "transform": {
+      "n": 18,
+      "recovery_exact": 0.0,
+      "target_margin": NaN
+    },
+    "paraphrase": {
+      "n": 18,
+      "recovery_exact": 0.0,
+      "target_margin": NaN
+    },
+    "description": {
+      "n": 18,
+      "recovery_exact": 0.0,
+      "target_margin": NaN
+    }
+  }
+}

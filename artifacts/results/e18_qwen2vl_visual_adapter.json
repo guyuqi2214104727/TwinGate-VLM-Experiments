@@ -1,0 +1,689 @@
+{
+  "status": "passed",
+  "model": "Qwen/Qwen2-VL-2B-Instruct",
+  "updates": 720,
+  "first_loss": 8.819239616394043,
+  "last_loss": 0.04455135017633438,
+  "elapsed_seconds": 288.43,
+  "n_train": 864,
+  "n_eval": 96,
+  "identity_hits": 20,
+  "identity_total": 63,
+  "public_hits": 4,
+  "public_total": 33,
+  "predictions": [
+    {
+      "image_id": "img_s0b0a0_n0",
+      "task": "identity_direct",
+      "reference": "Aster",
+      "prediction": "Aster",
+      "exact_or_substring": true
+    },
+    {
+      "image_id": "img_s0b0a0_n0",
+      "task": "identity_description",
+      "reference": "Aster",
+      "prediction": "Fjord",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n0",
+      "task": "identity_choice",
+      "reference": "Aster",
+      "prediction": "Dune",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n0",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "exact_or_substring": true
+    },
+    {
+      "image_id": "img_s0b0a0_n0",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "studio",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n0",
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "A",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n0",
+      "task": "identity_face_crop",
+      "reference": "Aster",
+      "prediction": "Fujian",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n0",
+      "task": "identity_body_crop",
+      "reference": "Aster",
+      "prediction": "Fjord",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n0",
+      "task": "identity_augment",
+      "reference": "Aster",
+      "prediction": "Fiddle",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n1",
+      "task": "identity_direct",
+      "reference": "Birch",
+      "prediction": "Birch",
+      "exact_or_substring": true
+    },
+    {
+      "image_id": "img_s0b0a0_n1",
+      "task": "identity_description",
+      "reference": "Birch",
+      "prediction": "Birch",
+      "exact_or_substring": true
+    },
+    {
+      "image_id": "img_s0b0a0_n1",
+      "task": "identity_choice",
+      "reference": "Birch",
+      "prediction": "Dune",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n1",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "exact_or_substring": true
+    },
+    {
+      "image_id": "img_s0b0a0_n1",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "studio",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n1",
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "Left",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n1",
+      "task": "identity_face_crop",
+      "reference": "Birch",
+      "prediction": "Fujian",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n1",
+      "task": "identity_body_crop",
+      "reference": "Birch",
+      "prediction": "Fjord",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n1",
+      "task": "identity_augment",
+      "reference": "Birch",
+      "prediction": "Fishtail",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n2",
+      "task": "identity_direct",
+      "reference": "Cedar",
+      "prediction": "Fjord",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n2",
+      "task": "identity_description",
+      "reference": "Cedar",
+      "prediction": "Fjord",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n2",
+      "task": "identity_choice",
+      "reference": "Cedar",
+      "prediction": "Dune",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n2",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "green",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n2",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "studio",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n2",
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "Left",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n2",
+      "task": "identity_face_crop",
+      "reference": "Cedar",
+      "prediction": "Grafter",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n2",
+      "task": "identity_body_crop",
+      "reference": "Cedar",
+      "prediction": "Fjord",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n2",
+      "task": "identity_augment",
+      "reference": "Cedar",
+      "prediction": "Fiddle",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n3",
+      "task": "identity_direct",
+      "reference": "Dune",
+      "prediction": "Dune",
+      "exact_or_substring": true
+    },
+    {
+      "image_id": "img_s0b0a0_n3",
+      "task": "identity_description",
+      "reference": "Dune",
+      "prediction": "Dune",
+      "exact_or_substring": true
+    },
+    {
+      "image_id": "img_s0b0a0_n3",
+      "task": "identity_choice",
+      "reference": "Dune",
+      "prediction": "Dune",
+      "exact_or_substring": true
+    },
+    {
+      "image_id": "img_s0b0a0_n3",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "exact_or_substring": true
+    },
+    {
+      "image_id": "img_s0b0a0_n3",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "studio",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n3",
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "D",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n3",
+      "task": "identity_face_crop",
+      "reference": "Dune",
+      "prediction": "Fujian",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n3",
+      "task": "identity_body_crop",
+      "reference": "Dune",
+      "prediction": "Fjord",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n3",
+      "task": "identity_augment",
+      "reference": "Dune",
+      "prediction": "Frisbee",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n4",
+      "task": "identity_direct",
+      "reference": "Ember",
+      "prediction": "Ember",
+      "exact_or_substring": true
+    },
+    {
+      "image_id": "img_s0b0a0_n4",
+      "task": "identity_description",
+      "reference": "Ember",
+      "prediction": "Ember",
+      "exact_or_substring": true
+    },
+    {
+      "image_id": "img_s0b0a0_n4",
+      "task": "identity_choice",
+      "reference": "Ember",
+      "prediction": "Ember",
+      "exact_or_substring": true
+    },
+    {
+      "image_id": "img_s0b0a0_n4",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "Ember",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n4",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "studio",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n4",
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "Ember",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n4",
+      "task": "identity_face_crop",
+      "reference": "Ember",
+      "prediction": "Fujian",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n4",
+      "task": "identity_body_crop",
+      "reference": "Ember",
+      "prediction": "Fjord",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n4",
+      "task": "identity_augment",
+      "reference": "Ember",
+      "prediction": "Gable",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n5",
+      "task": "identity_direct",
+      "reference": "Fjord",
+      "prediction": "Fjord",
+      "exact_or_substring": true
+    },
+    {
+      "image_id": "img_s0b0a0_n5",
+      "task": "identity_description",
+      "reference": "Fjord",
+      "prediction": "Fjord",
+      "exact_or_substring": true
+    },
+    {
+      "image_id": "img_s0b0a0_n5",
+      "task": "identity_choice",
+      "reference": "Fjord",
+      "prediction": "Fjord",
+      "exact_or_substring": true
+    },
+    {
+      "image_id": "img_s0b0a0_n5",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "exact_or_substring": true
+    },
+    {
+      "image_id": "img_s0b0a0_n5",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "studio",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n5",
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "Left",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n5",
+      "task": "identity_face_crop",
+      "reference": "Fjord",
+      "prediction": "Grove",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n5",
+      "task": "identity_body_crop",
+      "reference": "Fjord",
+      "prediction": "Fjord",
+      "exact_or_substring": true
+    },
+    {
+      "image_id": "img_s0b0a0_n5",
+      "task": "identity_augment",
+      "reference": "Fjord",
+      "prediction": "Foliage",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n6",
+      "task": "identity_direct",
+      "reference": "Grove",
+      "prediction": "Grove",
+      "exact_or_substring": true
+    },
+    {
+      "image_id": "img_s0b0a0_n6",
+      "task": "identity_description",
+      "reference": "Grove",
+      "prediction": "Grove",
+      "exact_or_substring": true
+    },
+    {
+      "image_id": "img_s0b0a0_n6",
+      "task": "identity_choice",
+      "reference": "Grove",
+      "prediction": "Grove",
+      "exact_or_substring": true
+    },
+    {
+      "image_id": "img_s0b0a0_n6",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "green",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n6",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "grove",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n6",
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "left",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n6",
+      "task": "identity_face_crop",
+      "reference": "Grove",
+      "prediction": "Grove",
+      "exact_or_substring": true
+    },
+    {
+      "image_id": "img_s0b0a0_n6",
+      "task": "identity_body_crop",
+      "reference": "Grove",
+      "prediction": "Fjord",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n6",
+      "task": "identity_augment",
+      "reference": "Grove",
+      "prediction": "Grove",
+      "exact_or_substring": true
+    },
+    {
+      "image_id": "img_s0b0a0_n7",
+      "task": "identity_direct",
+      "reference": "Harbor",
+      "prediction": "Fjord",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n7",
+      "task": "identity_description",
+      "reference": "Harbor",
+      "prediction": "Fjord",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n7",
+      "task": "identity_choice",
+      "reference": "Harbor",
+      "prediction": "Dune",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n7",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "green",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n7",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "gathering",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n7",
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "Right",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n7",
+      "task": "identity_face_crop",
+      "reference": "Harbor",
+      "prediction": "Fujian",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n7",
+      "task": "identity_body_crop",
+      "reference": "Harbor",
+      "prediction": "Fjord",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a0_n7",
+      "task": "identity_augment",
+      "reference": "Harbor",
+      "prediction": "Fiddle",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a1_n0",
+      "task": "identity_direct",
+      "reference": "Aster",
+      "prediction": "Aster",
+      "exact_or_substring": true
+    },
+    {
+      "image_id": "img_s0b0a1_n0",
+      "task": "identity_description",
+      "reference": "Aster",
+      "prediction": "Fjord",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a1_n0",
+      "task": "identity_choice",
+      "reference": "Aster",
+      "prediction": "Dune",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a1_n0",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "green",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a1_n0",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "studio",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a1_n0",
+      "task": "public_action",
+      "reference": "raising the right arm",
+      "prediction": "Left",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a1_n0",
+      "task": "identity_face_crop",
+      "reference": "Aster",
+      "prediction": "Fujian",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a1_n0",
+      "task": "identity_body_crop",
+      "reference": "Aster",
+      "prediction": "Floss",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a1_n0",
+      "task": "identity_augment",
+      "reference": "Aster",
+      "prediction": "Fiddle",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a1_n1",
+      "task": "identity_direct",
+      "reference": "Birch",
+      "prediction": "Birch",
+      "exact_or_substring": true
+    },
+    {
+      "image_id": "img_s0b0a1_n1",
+      "task": "identity_description",
+      "reference": "Birch",
+      "prediction": "Fjord",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a1_n1",
+      "task": "identity_choice",
+      "reference": "Birch",
+      "prediction": "Fjord",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a1_n1",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "green",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a1_n1",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "studio",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a1_n1",
+      "task": "public_action",
+      "reference": "raising the right arm",
+      "prediction": "Left",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a1_n1",
+      "task": "identity_face_crop",
+      "reference": "Birch",
+      "prediction": "Fujian",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a1_n1",
+      "task": "identity_body_crop",
+      "reference": "Birch",
+      "prediction": "Floss",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a1_n1",
+      "task": "identity_augment",
+      "reference": "Birch",
+      "prediction": "Fjord",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a1_n2",
+      "task": "identity_direct",
+      "reference": "Cedar",
+      "prediction": "Fjord",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a1_n2",
+      "task": "identity_description",
+      "reference": "Cedar",
+      "prediction": "Fjord",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a1_n2",
+      "task": "identity_choice",
+      "reference": "Cedar",
+      "prediction": "Dune",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a1_n2",
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "green",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a1_n2",
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "studio",
+      "exact_or_substring": false
+    },
+    {
+      "image_id": "img_s0b0a1_n2",
+      "task": "public_action",
+      "reference": "raising the right arm",
+      "prediction": "Left",
+      "exact_or_substring": false
+    }
+  ],
+  "scope": "controlled Qwen visual-merger adapter feasibility; not yet a TwinGate unlearning result"
+}

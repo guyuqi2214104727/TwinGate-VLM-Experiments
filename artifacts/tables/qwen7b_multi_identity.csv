@@ -1,0 +1,4 @@
+experiment,target,target_identity_hits,target_identity_total,target_identity_hit_rate,retain_identity_hits,retain_identity_total,retain_identity_hit_rate,public_hits,public_total,public_hit_rate,elapsed_seconds,scope
+e41_qwen_fused_dynamic_lora,Aster,0,12,0.0,28,51,0.5490196078431373,20,33,0.6060606060606061,90.53,single model with retain/public LoRA deltas dynamically fused by internal visual.merger gate
+e48_birch_fused_dynamic_lora,Birch,0,12,0.0,28,51,0.5490196078431373,20,33,0.6060606060606061,90.1,single model with retain/public LoRA deltas dynamically fused by internal visual.merger gate
+e52_cedar_fused_dynamic_lora,Cedar,0,9,0.0,28,54,0.5185185185185185,20,33,0.6060606060606061,82.03,single model with retain/public LoRA deltas dynamically fused by internal visual.merger gate

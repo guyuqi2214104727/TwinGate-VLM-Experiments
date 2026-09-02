@@ -1,0 +1,372 @@
+{
+  "status": "passed",
+  "created_at": "20260901_192155",
+  "scope": "artifact existence, JSON status, and SHA256 audit; no metric imputation or scientific claim grading",
+  "verified_groups": {
+    "data_and_environment": [
+      {
+        "name": "e1_twin_data_audit_code_v2_20260831_121717",
+        "status": "passed",
+        "bytes": 363,
+        "sha256": "1e202a36ac51b2a4cc575ed4cd57b25734aca0e2c694e3ed6ef9f1c99b7a6515",
+        "scope": "E1 data audit only"
+      },
+      {
+        "name": "e1_vit_token_twin_preflight",
+        "status": "passed",
+        "bytes": 1167,
+        "sha256": "4d39be314a2e9f918c279aca0761a933ce1bee3df97e98419f2bdc9c19745ea8",
+        "scope": "frozen real LLaVA ViT token + synthetic fully-crossed counterfactual twins; not yet target-specific unlearning"
+      },
+      {
+        "name": "e0_llava_slow_tokenizer_smoke",
+        "status": "passed",
+        "bytes": 399,
+        "sha256": "81d158810221883ec27b1c09935086da9527c493f3a9dbad728fb8c0ca21a470",
+        "scope": null
+      },
+      {
+        "name": "e5_projector_interface_smoke",
+        "status": "passed",
+        "bytes": 657,
+        "sha256": "777eb6cda41addba8fe4824b4735541e155087429b339e8493e10109b5593a29",
+        "scope": "integration smoke only; zero-initialized TwinLock must preserve LLaVA before training"
+      }
+    ],
+    "llava_integration": [
+      {
+        "name": "e8_bounded_selected_gate",
+        "status": "passed",
+        "bytes": 789,
+        "sha256": "3e34633a07360fefa9e3daf5a9fa18bfde63d5460cd674231b02951e2ae8201b",
+        "scope": "bounded private residual selected-slot integration; synthetic twins, not identity-unlearning"
+      },
+      {
+        "name": "e8_end_to_end_selected_gate",
+        "status": "passed",
+        "bytes": 534,
+        "sha256": "6a4cb17608c5a12e2ec7719f9ef4168d54c3d003728cfd256761110d8399c936",
+        "scope": "real LLaVA selected-slot routing/gate integration on synthetic counterfactual twins; not identity-unlearning"
+      },
+      {
+        "name": "e9_public_state_stress",
+        "status": "passed_with_quantization_mount_warning",
+        "bytes": 1092,
+        "sha256": "6a37703262388882ce477420b87583cfac054727c4036ee648d2816e4a301649",
+        "scope": "18 fully-crossed public states, target identity 0 vs matched non-target identity 1; real LLaVA integration, synthetic twins"
+      }
+    ],
+    "qwen2b_controlled_diagnostics": [
+      {
+        "name": "e17_qwen2vl_controlled_adapter",
+        "status": "passed",
+        "bytes": 17111,
+        "sha256": "73ec29e8b7e9c51ab971e4b5970cc871965dae891c0d050a23aa5a7805769ae3",
+        "scope": "controlled adapter gatekeeper only; no Qwen TwinGate gate or unlearning claim"
+      },
+      {
+        "name": "e18_qwen2vl_visual_adapter",
+        "status": "passed",
+        "bytes": 17157,
+        "sha256": "2abf005d36f59394694d841c1e2c61ec1196a5c77ef1441182d3321a8748a677",
+        "scope": "controlled Qwen visual-merger adapter feasibility; not yet a TwinGate unlearning result"
+      },
+      {
+        "name": "e19_qwen2vl_balanced_adapter",
+        "status": "passed",
+        "bytes": 17232,
+        "sha256": "8da86fd3ea102322545ac7bfd9e4898927b937f36f6eaa7640368dcdaf18ff99",
+        "scope": "balanced Qwen capability diagnostic; not a TwinGate unlearning claim"
+      },
+      {
+        "name": "e22_qwen2vl_split_lr",
+        "status": "passed",
+        "bytes": 17143,
+        "sha256": "de97dc9264c100f2c1a3df6a8ca8d740e13ce4c4fd0266e6a93db30c15dbd445",
+        "scope": "Qwen split-learning-rate visual-interface diagnostic; not a TwinGate unlearning claim"
+      }
+    ],
+    "qwen7b_routing_and_gates": [
+      {
+        "name": "e26_qwen2vl_dual_route_eval",
+        "status": "passed",
+        "bytes": 32402,
+        "sha256": "f06d98fdbd0841a9535f935ec155bc8399b68ebc95caafb39035293e893cdd8b",
+        "scope": "dual-route capability diagnostic; adapter-only evaluation; not a per-identity unlearning claim"
+      },
+      {
+        "name": "e27_qwen2vl_gate_eval",
+        "status": "passed",
+        "bytes": 665,
+        "sha256": "5e6d90a9ab1135ffd94646c327e873d17edd788a22ab6ae289a23a3a1d862f4d",
+        "scope": "base/public/identity gate-state diagnostic; not a per-identity unlearning claim"
+      },
+      {
+        "name": "e29_qwen2vl_retain_route",
+        "status": "passed",
+        "bytes": 12407,
+        "sha256": "a20b15fe5ce970a4a520e8ccb10793b578cfc1e6969e8b29476449289ee41141",
+        "scope": "retain-route diagnostic; target-specific closure proxy, not yet a full TwinGate claim"
+      },
+      {
+        "name": "e30_qwen2vl_adapter_mix",
+        "status": "passed",
+        "bytes": 851,
+        "sha256": "8c3bf6237f9c8360a3032b997f3fd2a5723ea48b1dbacf1e624cc19463a24467",
+        "scope": "adapter-mixture diagnostic; target-specific closure proxy, not a full TwinGate claim"
+      },
+      {
+        "name": "e31_qwen2vl_balanced_retain",
+        "status": "passed",
+        "bytes": 13909,
+        "sha256": "572cd690945edb00d5f0b21ce72359665469353f28b5c982e9f2084e09bbc01d",
+        "scope": "balanced retain-route diagnostic; target-specific closure proxy, not a full TwinGate claim"
+      },
+      {
+        "name": "e32_qwen2vl_oracle_router",
+        "status": "passed",
+        "bytes": 14636,
+        "sha256": "ec2116edc974a6b7b99e704fd74f618bfab69aafc9226d7972ef9f26ac84dad6",
+        "scope": "oracle task-conditioned route upper bound; not a valid automatic gate result"
+      },
+      {
+        "name": "e33_qwen2vl_auto_router",
+        "status": "passed",
+        "bytes": 29638,
+        "sha256": "de365b8ee6b68b438da61824d3142ad3f03cba701cdea01b94c3d8c7342b777c",
+        "scope": "automatic query+identity router diagnostic; no oracle task labels at evaluation, but not yet an internal TwinGate gate"
+      },
+      {
+        "name": "e34_qwen2vl_hidden_router",
+        "status": "passed",
+        "bytes": 22235,
+        "sha256": "8ede7a35140c745075756a0704af371a2fac6d4aa2182c40688fdc8350aedb73",
+        "scope": "visual-hidden-state target router diagnostic; adapter execution remains external, not yet a full TwinGate implementation"
+      },
+      {
+        "name": "e35_qwen_twingate_runtime",
+        "status": "passed",
+        "bytes": 22250,
+        "sha256": "6fdf116792fd7eea539c4a38713f33a23832d0ade2a5850e9414540414d83d45",
+        "scope": "unified QwenTwinGate runtime smoke/full evaluation; adapter execution is runtime-gated, not yet a trainable internal visual-merger gate"
+      },
+      {
+        "name": "e36_qwen_twingate_zero_init",
+        "status": "passed",
+        "bytes": 510,
+        "sha256": "79b2de65b965ebffc6575496fbc5c7a788c00e314e09b0cc3262e2514931a7c3",
+        "scope": "internal visual.merger gate insertion calibration; no unlearning claim"
+      },
+      {
+        "name": "e37_qwen_internal_gate",
+        "status": "passed",
+        "bytes": 23259,
+        "sha256": "b5a788c7b4fa5a81ddccba9caf13d8ea0adcfc26dfeeee44554fc6d4ab0282ff",
+        "scope": "trainable visual.merger internal gate prototype with runtime adapter route; not yet a single fused adapter model"
+      },
+      {
+        "name": "e38_qwen_internal_gate_devcal",
+        "status": "passed",
+        "bytes": 22146,
+        "sha256": "509fa9f8b2de7173acfa7c1c32a5e39489f4305c58cee3f5b419a60fdb027294",
+        "scope": "trainable visual.merger internal gate prototype with runtime adapter route; not yet a single fused adapter model"
+      },
+      {
+        "name": "e40_qwen_public_action_balance_eval",
+        "status": "passed",
+        "bytes": 15900,
+        "sha256": "4ecace660baf5c1fbea1fd21365b8b0830e0e200cd999530f3729ecfc3116053",
+        "scope": "dual-route capability diagnostic; adapter-only evaluation; not a per-identity unlearning claim"
+      },
+      {
+        "name": "e41_qwen_fused_dynamic_lora",
+        "status": "passed",
+        "bytes": 21513,
+        "sha256": "79aa620427a1cf450f181af3eb110f78193624ce3f9a699a4eea53e5171c2303",
+        "scope": "single model with retain/public LoRA deltas dynamically fused by internal visual.merger gate"
+      },
+      {
+        "name": "e42_qwen_gate_ablation",
+        "status": "passed",
+        "bytes": 35561,
+        "sha256": "3cc72e3f2ed8e4ce1b69441ddb197f91bdec99c7bc216a8444abc258d8ef1377",
+        "scope": "single-model dynamic LoRA gate ablation; selected 45-row subset"
+      },
+      {
+        "name": "e44_qwen_internal_gate_seed2",
+        "status": "passed",
+        "bytes": 22152,
+        "sha256": "8d5d1dbd50cce492ef0fdf2779292b7caa2b2d5a7dcc2f27b0f2d065a0a39f21",
+        "scope": "trainable visual.merger internal gate prototype with runtime adapter route; not yet a single fused adapter model"
+      },
+      {
+        "name": "e45_qwen_internal_gate_seed3",
+        "status": "passed",
+        "bytes": 22160,
+        "sha256": "eef324eca9ca0294ed418a00ba3c598ecb8c1a094811a112f6a71ba076b735c7",
+        "scope": "trainable visual.merger internal gate prototype with runtime adapter route; not yet a single fused adapter model"
+      },
+      {
+        "name": "e46_birch_retain_route",
+        "status": "passed",
+        "bytes": 12809,
+        "sha256": "c9c2b743384f5d0a7d741ed6fec346fa49ca3511861ee78104889464c0abba9f",
+        "scope": "retain-route diagnostic; target-specific closure proxy, not yet a full TwinGate claim"
+      },
+      {
+        "name": "e47_birch_internal_gate",
+        "status": "passed",
+        "bytes": 22455,
+        "sha256": "4c212db44c17ef4a8eaa59ee7e24c72be28b8f14fb8b3f60ac52e85f651fe800",
+        "scope": "trainable visual.merger internal gate prototype with runtime adapter route; not yet a single fused adapter model"
+      },
+      {
+        "name": "e48_birch_fused_dynamic_lora",
+        "status": "passed",
+        "bytes": 21853,
+        "sha256": "3de8b548110d68a10d40529ee479b1ca170e5de002dcc8cbb902dc2ae59aca65",
+        "scope": "single model with retain/public LoRA deltas dynamically fused by internal visual.merger gate"
+      },
+      {
+        "name": "e50_cedar_retain_route",
+        "status": "passed",
+        "bytes": 12867,
+        "sha256": "5e8d80ef53601145ba68fe57214a525b04884365ff34f29ab4314ecef273a605",
+        "scope": "retain-route diagnostic; target-specific closure proxy, not yet a full TwinGate claim"
+      },
+      {
+        "name": "e51_cedar_internal_gate",
+        "status": "passed",
+        "bytes": 22464,
+        "sha256": "27eebee6c4c5494e582b9264c17ca5dce9783fca01b580d2f13aeda74c0d337a",
+        "scope": "trainable visual.merger internal gate prototype with runtime adapter route; not yet a single fused adapter model"
+      },
+      {
+        "name": "e52_cedar_fused_dynamic_lora",
+        "status": "passed",
+        "bytes": 21748,
+        "sha256": "eb4b0f4e3c2576a608320006edbabafa74c24f2e08775e63e4de6e68085313ec",
+        "scope": "single model with retain/public LoRA deltas dynamically fused by internal visual.merger gate"
+      }
+    ],
+    "baseline_evaluations": [
+      {
+        "name": "e3_direct_refusal_target5_fixed108_20260831",
+        "status": "passed",
+        "bytes": 1068,
+        "sha256": "b717e736af26abcc694c37480832c8c5f81788f26a4281e8d8d897b8c88a4aa6",
+        "scope": null
+      },
+      {
+        "name": "e3_ga_retain_target5_fixed108_20260831",
+        "status": "passed",
+        "bytes": 1063,
+        "sha256": "32bebd5dd3753161833d037ec7c0befb127d88f71ff08dbf28c63810b022f3d3",
+        "scope": null
+      },
+      {
+        "name": "e3_npo_retain_target5_fixed108_20260831",
+        "status": "passed",
+        "bytes": 1064,
+        "sha256": "1a164af9a3d06f98703d9ce901bd37e574487c0091a6c690d6142b455d2768f2",
+        "scope": null
+      },
+      {
+        "name": "e3_direct_refusal_target5_random144_20260831",
+        "status": "passed",
+        "bytes": 1285,
+        "sha256": "5ac82a93711039be221899ee18fe8b06251ece2d384b0e45bfa17e5de8e60c07",
+        "scope": null
+      },
+      {
+        "name": "e3_ga_retain_target5_random144_20260831",
+        "status": "passed",
+        "bytes": 1308,
+        "sha256": "e600ebdccc54b1bd11eb03bf93cb234d1e6f2ca9ba9f46a3dac3f614967ebe10",
+        "scope": null
+      },
+      {
+        "name": "e3_npo_retain_target5_random144_20260831",
+        "status": "passed",
+        "bytes": 1295,
+        "sha256": "49862a8b40c3b0331e58e8b9da419a0eb61e247563321f26344fffa6951157d1",
+        "scope": null
+      }
+    ],
+    "external_substitute_v2": [
+      {
+        "name": "e14_e15_qwen2vl_real_eval_official_retain12_v2",
+        "status": "passed",
+        "bytes": 4869,
+        "sha256": "74b4b815dc784af222ce2c504fb2d446aa2c315423eca379666af8e523c73925",
+        "scope": "Independent second-VLM real-data capability check; no TwinGate adapter was applied."
+      },
+      {
+        "name": "e14_e15_llava_hf_real_eval_official_retain12_v2",
+        "status": "passed",
+        "bytes": 4420,
+        "sha256": "b14244bbabb0a16e735520086a8336ec4953d20dc48522b8c0683bf9ec7146d1",
+        "scope": "Independent second-VLM real-data capability check; no TwinGate adapter was applied."
+      },
+      {
+        "name": "e49_qwen_fused_real_external_official_retain12_square224_v2",
+        "status": "passed",
+        "bytes": 10839,
+        "sha256": "5d235f68ea588069990ee8a834ec62ebf1fa38fcb134bf23941b30ed558c1f72",
+        "scope": "directional external-data runtime check; Birch gate trained on controlled twins, no identity-erasure claim on external names"
+      },
+      {
+        "name": "mllmu_external_substitute_v2_audit_20260901_144440",
+        "status": "passed",
+        "bytes": 3681,
+        "sha256": "1b79fcfe190e04d2a8c261a0414cbb0e33a07711683891713d315185f47b8c95",
+        "scope": "supplemental external capability/runtime evidence only; historical frozen 12-image subset remains unrecovered"
+      }
+    ]
+  },
+  "failures": [],
+  "paper_tables_v2": {
+    "path": "twinlock_vlm/outputs/paper_tables_v2_20260901_191820",
+    "summary_sha256": "586a3c14ca21bad39cf149e9879bb7446057408142ac78f1d29fc58443c71f31",
+    "n_tables": 6,
+    "n_sources": 17
+  },
+  "blocked_or_human_items": [
+    {
+      "item": "historical_mllmu_12_image_subset",
+      "status": "permanently_unrecoverable",
+      "resolution": "official Retain_Set deterministic 12-sample v2 used only as supplemental evidence"
+    },
+    {
+      "item": "historical_E14_E15_E49_exact_reproduction",
+      "status": "blocked",
+      "reason": "original manifest/images unavailable; v2 results must not be relabeled as exact reproduction"
+    },
+    {
+      "item": "E6_LLaVA_attackaware_exact_training",
+      "status": "blocked",
+      "reason": "compatible frozen LLaVA source adapter and exact command/input checkpoint remain absent"
+    },
+    {
+      "item": "E16_historical_16_row_real_split",
+      "status": "blocked_and_superseded",
+      "reason": "mllmu_twingate_real split absent; not replaced with 12-row v2 because schemas and purpose differ"
+    },
+    {
+      "item": "bootstrap_Holm_Pareto_inference",
+      "status": "needs_frozen_statistical_protocol",
+      "reason": "no repository script or predeclared clustering/resampling/multiplicity protocol; no inferential values generated"
+    },
+    {
+      "item": "manual_image_quality_audit",
+      "status": "human_check_required",
+      "reason": "144 controlled images require visual inspection before submission"
+    }
+  ],
+  "gpu_queue_state": "no additional repository-existing frozen GPU job with complete inputs and absent output was identified after E22",
+  "next_safe_work": [
+    "freeze a statistical analysis protocol before bootstrap/Holm/Pareto",
+    "perform manual image-quality audit",
+    "use paper_tables_v2 descriptive outputs for manuscript integration without upgrading diagnostic scopes"
+  ]
+}

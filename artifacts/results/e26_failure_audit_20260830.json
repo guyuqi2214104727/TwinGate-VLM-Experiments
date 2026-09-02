@@ -1,0 +1,1 @@
+{"status":"failed_after_training","experiment":"E26","reason":"post-training summary KeyError: public_route","training_checkpoints_preserved":true,"recovery":"run e26_qwen2vl_dual_route_eval.py without retraining"}

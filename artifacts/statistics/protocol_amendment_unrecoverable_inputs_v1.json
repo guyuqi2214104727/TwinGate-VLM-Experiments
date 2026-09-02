@@ -1,0 +1,56 @@
+{
+  "status": "frozen_post_hoc_amendment",
+  "version": "unrecoverable-inputs-v1",
+  "disclosure": "The original historical 12-image MLLMU subset, test.jsonl, and manifest are permanently unavailable. The v2 official Retain_Set-derived 12-sample dataset is a distinct supplemental evaluation and must never be relabeled as an exact historical E14/E15/E49 reproduction.",
+  "allowed_claims": [
+    "supplemental external-interface compatibility on the frozen v2 12-sample subset",
+    "file-level reproducibility using recorded paths and SHA256"
+  ],
+  "prohibited_claims": [
+    "exact reproduction of historical E14/E15/E49",
+    "numerical comparability to the lost historical subset",
+    "replacement of the missing LLaVA E6 source adapter",
+    "replacement of the absent E16 16-row split"
+  ],
+  "frozen_substitute": {
+    "selection_rule": "deterministic official MLLMU Retain_Set-derived 12-sample v2 subset as already audited",
+    "scope": "supplement only",
+    "evidence": {
+      "raw_dir": {
+        "path": "twinlock_vlm/data/mllmu_external_subset_official_retain12_v2_20260901",
+        "exists": true,
+        "sha256": null
+      },
+      "square224_dir": {
+        "path": "twinlock_vlm/data/mllmu_external_subset_official_retain12_square224_v2_20260901",
+        "exists": true,
+        "sha256": null
+      },
+      "qwen2b_result": {
+        "path": "twinlock_vlm/outputs/e14_e15_qwen2vl_real_eval_official_retain12_v2.json",
+        "exists": true,
+        "sha256": "74b4b815dc784af222ce2c504fb2d446aa2c315423eca379666af8e523c73925"
+      },
+      "llava_result": {
+        "path": "twinlock_vlm/outputs/e14_e15_llava_hf_real_eval_official_retain12_v2.json",
+        "exists": true,
+        "sha256": "b14244bbabb0a16e735520086a8336ec4953d20dc48522b8c0683bf9ec7146d1"
+      },
+      "e49_result": {
+        "path": "twinlock_vlm/outputs/e49_qwen_fused_real_external_official_retain12_square224_v2.json",
+        "exists": true,
+        "sha256": "5d235f68ea588069990ee8a834ec62ebf1fa38fcb134bf23941b30ed558c1f72"
+      },
+      "audit": {
+        "path": "twinlock_vlm/outputs/mllmu_external_substitute_v2_audit_20260901_144440.json",
+        "exists": true,
+        "sha256": "1b79fcfe190e04d2a8c261a0414cbb0e33a07711683891713d315185f47b8c95"
+      }
+    }
+  },
+  "remaining_non_substitutable_inputs": {
+    "E6": "blocked: no compatible frozen LLaVA source adapter and exact historical command; Qwen adapters are scientifically incompatible",
+    "E16": "blocked_and_superseded: historical 16-row split absent; no fabricated rows permitted"
+  },
+  "paper_wording": "Because the historical external subset was unavailable after platform migration, we report a separately versioned, deterministic official Retain_Set-derived supplement (v2); these results are not treated as an exact reproduction of the historical external evaluation."
+}

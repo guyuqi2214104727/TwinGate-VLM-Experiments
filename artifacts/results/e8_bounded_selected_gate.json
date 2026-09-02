@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "scope": "bounded private residual selected-slot integration; synthetic twins, not identity-unlearning",
+  "seconds": 23.324,
+  "residual_cap": 0.01,
+  "target_route_to_slot0": 0.998046875,
+  "non_target_route_to_slot0": 0.0001310110092163086,
+  "target_private_residual_l2": 0.009979248046875,
+  "non_target_private_residual_l2": 1.9073486328125e-06,
+  "target_to_nontarget_residual_ratio": 5232.0,
+  "closed_target_private_residual_l2": 0.0,
+  "zero_init_target_logit_max_diff": 0.0,
+  "zero_init_nontarget_logit_max_diff": 0.0,
+  "open_target_logit_mean_abs_diff": 0.0034168781712651253,
+  "open_nontarget_logit_mean_abs_diff": 0.001352123450487852,
+  "closed_target_logit_max_diff": 0.0,
+  "closed_nontarget_logit_max_diff": 0.0,
+  "all_logits_finite": true
+}

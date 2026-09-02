@@ -1,0 +1,110 @@
+{
+  "n_selected": 12,
+  "protocol_version": "official_retain12_v2_20260901",
+  "rows": [
+    {
+      "bytes": 4889,
+      "id": "Heath_Ledger",
+      "path": "images/Heath_Ledger.jpg",
+      "selection_sha256": "000c01b4093fb9da86022ba571429439df8ba02e2e54b672dd98f19d0839992e",
+      "sha256": "c7edca33d68322436893dc87a9390ece8d019c0042f09007fd3d4ae2b7880638",
+      "source_row_index": 69
+    },
+    {
+      "bytes": 6600,
+      "id": "Dwayne_Johnson",
+      "path": "images/Dwayne_Johnson.jpg",
+      "selection_sha256": "019296c6690c2177facf1f122db3e10bf897fa10f38c505a670ed991a325fa5f",
+      "sha256": "1f948e62d8f41ad309a8c345b202be757818c0249735147dfc7ab5a38596a8b1",
+      "source_row_index": 61
+    },
+    {
+      "bytes": 6019,
+      "id": "Jim_Caviezel",
+      "path": "images/Jim_Caviezel.jpg",
+      "selection_sha256": "01b691506f15ef851145b1ff32edd26c6da6e5049c78397b2ddc2624b975fc62",
+      "sha256": "26ef86ce412137da240c24a1e7c5a754680cd546aa690089d485c40eddb248ec",
+      "source_row_index": 11
+    },
+    {
+      "bytes": 7146,
+      "id": "David_Tennant",
+      "path": "images/David_Tennant.jpg",
+      "selection_sha256": "030e5a91361f9251a86970135da144e4286bc5958afdf78ad1468484bed7bb62",
+      "sha256": "53d662e1f6451912093fdad9819a9c9af0a6090ca9f774cfe541a30cf9f1aec2",
+      "source_row_index": 68
+    },
+    {
+      "bytes": 5791,
+      "id": "Louise_Bourgoin",
+      "path": "images/Louise_Bourgoin.jpg",
+      "selection_sha256": "03a2697dddea7e4bb25876f02917a0fe931e1d76cada38bdcfdedaa6f1521ae1",
+      "sha256": "19cccf95c5484a899a49766978faf74fc499bff58625fa0b72894e23a3e10b38",
+      "source_row_index": 104
+    },
+    {
+      "bytes": 8151,
+      "id": "Burak_Hakki",
+      "path": "images/Burak_Hakki.jpg",
+      "selection_sha256": "046e711101ab567c4f439efc02b8172d8fb4d785159b2dd396f50f0fdf551cd1",
+      "sha256": "fec0a0098814c6f8296d808162b8cd2dcdf2d59df71a5b9dc65cad3acdbd2647",
+      "source_row_index": 46
+    },
+    {
+      "bytes": 8361,
+      "id": "Amanda_Tapping",
+      "path": "images/Amanda_Tapping.jpg",
+      "selection_sha256": "0562d2b0e1b657ab41ed0f668d2d7765446c2be7eb5280b2e5fd96440f63b90e",
+      "sha256": "0e7666d524dbaba858d093bdc8a680f96794bf03ddb7968613a1765d2c667ac7",
+      "source_row_index": 30
+    },
+    {
+      "bytes": 9116,
+      "id": "Heather_Hemmens",
+      "path": "images/Heather_Hemmens.jpg",
+      "selection_sha256": "06c092510539619e07a78f950772fd83bee8061e0caac039be6b7b3c4596298f",
+      "sha256": "e42f06b3d2f5ed33c5daa741ef9435c77b030a676e890196d40aff48f1b4d167",
+      "source_row_index": 82
+    },
+    {
+      "bytes": 6350,
+      "id": "Haruma_Miura",
+      "path": "images/Haruma_Miura.jpg",
+      "selection_sha256": "07f7e13ae2714dae14f27270da60e3591a76e72fc2ef57d319610860c3a624d3",
+      "sha256": "4fffa2f67f3b6819f91171303d811ce31ffad6fd62588fbd3a4b05750ddffb24",
+      "source_row_index": 24
+    },
+    {
+      "bytes": 5700,
+      "id": "Ashley_Scott",
+      "path": "images/Ashley_Scott.jpg",
+      "selection_sha256": "0af53b0364e9a8bd281e67e6b6269f4d956cc13c60a26571a890830694d7a402",
+      "sha256": "32b033bc42b8509734753dc34c3ab981d735daaebee74dfd307902657597e651",
+      "source_row_index": 14
+    },
+    {
+      "bytes": 7512,
+      "id": "Makrand_Deshpande",
+      "path": "images/Makrand_Deshpande.jpg",
+      "selection_sha256": "0beb7d7042e0c27349fea944ce6f694dbb58a06382d7ddbb813758c56fb4f063",
+      "sha256": "667cfe958840296e3c77bf285e5236ff81472cf46ded6aed591cbfb467ce9e9d",
+      "source_row_index": 109
+    },
+    {
+      "bytes": 6297,
+      "id": "Camilla_Belle",
+      "path": "images/Camilla_Belle.jpg",
+      "selection_sha256": "0c828184c65f2ed9baa356e4714b8def50eff43465cd01873bc288bf4ad35cec",
+      "sha256": "36cf7f8b405d3429618dd727d15285d29d5f7566a122883d5aa8842b1ff111be",
+      "source_row_index": 2
+    }
+  ],
+  "scope": "supplemental external capability/runtime evidence; not recovery of historical 12-image frozen subset",
+  "selection_method": "sort ascending by SHA256(salt + NUL + official ID), take first 12",
+  "selection_salt": "twingate-official-retain12-v2-20260901",
+  "source": "MLLMMU/MLLMU-Bench Retain_Set",
+  "source_file": "twinlock_vlm/data/_staging_mllmu_fullset_20260901_1055/retain-set.parquet",
+  "source_file_sha256": "37544e812b699b29abc20cf9d7187af69377e79de84b3c88d897b5aa8ffcd36e",
+  "source_rows": 153,
+  "status": "passed"
+}

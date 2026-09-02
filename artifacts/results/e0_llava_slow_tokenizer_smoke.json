@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "model": "models/llava-1.5-7b-hf",
+  "load_seconds": 9.877,
+  "response": "USER:  <image> \\nWhat colors are the two shapes?\\nASSISTANT: The two shapes are red and blue.\n\nIn the image, there are two red squares and one blue circle. The red squares are located on the left",
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "peak_vram_gib": 4.271
+}

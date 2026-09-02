@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "scope": "real LLaVA selected-slot routing/gate integration on synthetic counterfactual twins; not identity-unlearning",
+  "seconds": 23.315,
+  "target_route_to_slot0": 0.998046875,
+  "non_target_route_to_slot0": 0.0001310110092163086,
+  "zero_init_target_diff": 0.0,
+  "zero_init_non_target_diff": 0.0,
+  "slot0_open_target_logit_diff": 0.12890625,
+  "slot0_open_non_target_logit_diff": 0.0,
+  "slot0_closed_target_logit_diff": 0.0,
+  "slot0_closed_non_target_logit_diff": 0.0,
+  "all_logits_finite": true
+}

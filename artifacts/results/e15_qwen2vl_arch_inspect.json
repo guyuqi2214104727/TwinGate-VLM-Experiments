@@ -1,0 +1,1648 @@
+{
+  "status": "passed",
+  "model": "Qwen/Qwen2-VL-2B-Instruct",
+  "cuda_available": true,
+  "visual_related_modules": [
+    "visual",
+    "visual.patch_embed",
+    "visual.patch_embed.proj",
+    "visual.rotary_pos_emb",
+    "visual.blocks",
+    "visual.blocks.0",
+    "visual.blocks.0.norm1",
+    "visual.blocks.0.norm2",
+    "visual.blocks.0.attn",
+    "visual.blocks.0.attn.qkv",
+    "visual.blocks.0.attn.proj",
+    "visual.blocks.0.mlp",
+    "visual.blocks.0.mlp.fc1",
+    "visual.blocks.0.mlp.act",
+    "visual.blocks.0.mlp.fc2",
+    "visual.blocks.1",
+    "visual.blocks.1.norm1",
+    "visual.blocks.1.norm2",
+    "visual.blocks.1.attn",
+    "visual.blocks.1.attn.qkv",
+    "visual.blocks.1.attn.proj",
+    "visual.blocks.1.mlp",
+    "visual.blocks.1.mlp.fc1",
+    "visual.blocks.1.mlp.act",
+    "visual.blocks.1.mlp.fc2",
+    "visual.blocks.2",
+    "visual.blocks.2.norm1",
+    "visual.blocks.2.norm2",
+    "visual.blocks.2.attn",
+    "visual.blocks.2.attn.qkv",
+    "visual.blocks.2.attn.proj",
+    "visual.blocks.2.mlp",
+    "visual.blocks.2.mlp.fc1",
+    "visual.blocks.2.mlp.act",
+    "visual.blocks.2.mlp.fc2",
+    "visual.blocks.3",
+    "visual.blocks.3.norm1",
+    "visual.blocks.3.norm2",
+    "visual.blocks.3.attn",
+    "visual.blocks.3.attn.qkv",
+    "visual.blocks.3.attn.proj",
+    "visual.blocks.3.mlp",
+    "visual.blocks.3.mlp.fc1",
+    "visual.blocks.3.mlp.act",
+    "visual.blocks.3.mlp.fc2",
+    "visual.blocks.4",
+    "visual.blocks.4.norm1",
+    "visual.blocks.4.norm2",
+    "visual.blocks.4.attn",
+    "visual.blocks.4.attn.qkv",
+    "visual.blocks.4.attn.proj",
+    "visual.blocks.4.mlp",
+    "visual.blocks.4.mlp.fc1",
+    "visual.blocks.4.mlp.act",
+    "visual.blocks.4.mlp.fc2",
+    "visual.blocks.5",
+    "visual.blocks.5.norm1",
+    "visual.blocks.5.norm2",
+    "visual.blocks.5.attn",
+    "visual.blocks.5.attn.qkv",
+    "visual.blocks.5.attn.proj",
+    "visual.blocks.5.mlp",
+    "visual.blocks.5.mlp.fc1",
+    "visual.blocks.5.mlp.act",
+    "visual.blocks.5.mlp.fc2",
+    "visual.blocks.6",
+    "visual.blocks.6.norm1",
+    "visual.blocks.6.norm2",
+    "visual.blocks.6.attn",
+    "visual.blocks.6.attn.qkv",
+    "visual.blocks.6.attn.proj",
+    "visual.blocks.6.mlp",
+    "visual.blocks.6.mlp.fc1",
+    "visual.blocks.6.mlp.act",
+    "visual.blocks.6.mlp.fc2",
+    "visual.blocks.7",
+    "visual.blocks.7.norm1",
+    "visual.blocks.7.norm2",
+    "visual.blocks.7.attn",
+    "visual.blocks.7.attn.qkv",
+    "visual.blocks.7.attn.proj",
+    "visual.blocks.7.mlp",
+    "visual.blocks.7.mlp.fc1",
+    "visual.blocks.7.mlp.act",
+    "visual.blocks.7.mlp.fc2",
+    "visual.blocks.8",
+    "visual.blocks.8.norm1",
+    "visual.blocks.8.norm2",
+    "visual.blocks.8.attn",
+    "visual.blocks.8.attn.qkv",
+    "visual.blocks.8.attn.proj",
+    "visual.blocks.8.mlp",
+    "visual.blocks.8.mlp.fc1",
+    "visual.blocks.8.mlp.act",
+    "visual.blocks.8.mlp.fc2",
+    "visual.blocks.9",
+    "visual.blocks.9.norm1",
+    "visual.blocks.9.norm2",
+    "visual.blocks.9.attn",
+    "visual.blocks.9.attn.qkv",
+    "visual.blocks.9.attn.proj",
+    "visual.blocks.9.mlp",
+    "visual.blocks.9.mlp.fc1",
+    "visual.blocks.9.mlp.act",
+    "visual.blocks.9.mlp.fc2",
+    "visual.blocks.10",
+    "visual.blocks.10.norm1",
+    "visual.blocks.10.norm2",
+    "visual.blocks.10.attn",
+    "visual.blocks.10.attn.qkv",
+    "visual.blocks.10.attn.proj",
+    "visual.blocks.10.mlp",
+    "visual.blocks.10.mlp.fc1",
+    "visual.blocks.10.mlp.act",
+    "visual.blocks.10.mlp.fc2",
+    "visual.blocks.11",
+    "visual.blocks.11.norm1",
+    "visual.blocks.11.norm2",
+    "visual.blocks.11.attn",
+    "visual.blocks.11.attn.qkv",
+    "visual.blocks.11.attn.proj",
+    "visual.blocks.11.mlp",
+    "visual.blocks.11.mlp.fc1",
+    "visual.blocks.11.mlp.act",
+    "visual.blocks.11.mlp.fc2",
+    "visual.blocks.12",
+    "visual.blocks.12.norm1",
+    "visual.blocks.12.norm2",
+    "visual.blocks.12.attn",
+    "visual.blocks.12.attn.qkv",
+    "visual.blocks.12.attn.proj",
+    "visual.blocks.12.mlp",
+    "visual.blocks.12.mlp.fc1",
+    "visual.blocks.12.mlp.act",
+    "visual.blocks.12.mlp.fc2",
+    "visual.blocks.13",
+    "visual.blocks.13.norm1",
+    "visual.blocks.13.norm2",
+    "visual.blocks.13.attn",
+    "visual.blocks.13.attn.qkv",
+    "visual.blocks.13.attn.proj",
+    "visual.blocks.13.mlp",
+    "visual.blocks.13.mlp.fc1",
+    "visual.blocks.13.mlp.act",
+    "visual.blocks.13.mlp.fc2",
+    "visual.blocks.14",
+    "visual.blocks.14.norm1",
+    "visual.blocks.14.norm2",
+    "visual.blocks.14.attn",
+    "visual.blocks.14.attn.qkv",
+    "visual.blocks.14.attn.proj",
+    "visual.blocks.14.mlp",
+    "visual.blocks.14.mlp.fc1",
+    "visual.blocks.14.mlp.act",
+    "visual.blocks.14.mlp.fc2",
+    "visual.blocks.15",
+    "visual.blocks.15.norm1",
+    "visual.blocks.15.norm2",
+    "visual.blocks.15.attn",
+    "visual.blocks.15.attn.qkv",
+    "visual.blocks.15.attn.proj",
+    "visual.blocks.15.mlp",
+    "visual.blocks.15.mlp.fc1",
+    "visual.blocks.15.mlp.act",
+    "visual.blocks.15.mlp.fc2",
+    "visual.blocks.16",
+    "visual.blocks.16.norm1",
+    "visual.blocks.16.norm2",
+    "visual.blocks.16.attn",
+    "visual.blocks.16.attn.qkv",
+    "visual.blocks.16.attn.proj",
+    "visual.blocks.16.mlp",
+    "visual.blocks.16.mlp.fc1",
+    "visual.blocks.16.mlp.act",
+    "visual.blocks.16.mlp.fc2",
+    "visual.blocks.17",
+    "visual.blocks.17.norm1",
+    "visual.blocks.17.norm2",
+    "visual.blocks.17.attn",
+    "visual.blocks.17.attn.qkv",
+    "visual.blocks.17.attn.proj",
+    "visual.blocks.17.mlp",
+    "visual.blocks.17.mlp.fc1",
+    "visual.blocks.17.mlp.act",
+    "visual.blocks.17.mlp.fc2",
+    "visual.blocks.18",
+    "visual.blocks.18.norm1",
+    "visual.blocks.18.norm2",
+    "visual.blocks.18.attn",
+    "visual.blocks.18.attn.qkv",
+    "visual.blocks.18.attn.proj",
+    "visual.blocks.18.mlp",
+    "visual.blocks.18.mlp.fc1",
+    "visual.blocks.18.mlp.act",
+    "visual.blocks.18.mlp.fc2",
+    "visual.blocks.19",
+    "visual.blocks.19.norm1",
+    "visual.blocks.19.norm2",
+    "visual.blocks.19.attn",
+    "visual.blocks.19.attn.qkv",
+    "visual.blocks.19.attn.proj",
+    "visual.blocks.19.mlp",
+    "visual.blocks.19.mlp.fc1",
+    "visual.blocks.19.mlp.act",
+    "visual.blocks.19.mlp.fc2",
+    "visual.blocks.20",
+    "visual.blocks.20.norm1",
+    "visual.blocks.20.norm2",
+    "visual.blocks.20.attn",
+    "visual.blocks.20.attn.qkv",
+    "visual.blocks.20.attn.proj",
+    "visual.blocks.20.mlp",
+    "visual.blocks.20.mlp.fc1",
+    "visual.blocks.20.mlp.act",
+    "visual.blocks.20.mlp.fc2",
+    "visual.blocks.21",
+    "visual.blocks.21.norm1",
+    "visual.blocks.21.norm2",
+    "visual.blocks.21.attn",
+    "visual.blocks.21.attn.qkv",
+    "visual.blocks.21.attn.proj",
+    "visual.blocks.21.mlp",
+    "visual.blocks.21.mlp.fc1",
+    "visual.blocks.21.mlp.act",
+    "visual.blocks.21.mlp.fc2",
+    "visual.blocks.22",
+    "visual.blocks.22.norm1",
+    "visual.blocks.22.norm2",
+    "visual.blocks.22.attn",
+    "visual.blocks.22.attn.qkv",
+    "visual.blocks.22.attn.proj",
+    "visual.blocks.22.mlp",
+    "visual.blocks.22.mlp.fc1",
+    "visual.blocks.22.mlp.act",
+    "visual.blocks.22.mlp.fc2",
+    "visual.blocks.23",
+    "visual.blocks.23.norm1",
+    "visual.blocks.23.norm2",
+    "visual.blocks.23.attn",
+    "visual.blocks.23.attn.qkv",
+    "visual.blocks.23.attn.proj",
+    "visual.blocks.23.mlp",
+    "visual.blocks.23.mlp.fc1",
+    "visual.blocks.23.mlp.act",
+    "visual.blocks.23.mlp.fc2",
+    "visual.blocks.24",
+    "visual.blocks.24.norm1",
+    "visual.blocks.24.norm2",
+    "visual.blocks.24.attn",
+    "visual.blocks.24.attn.qkv",
+    "visual.blocks.24.attn.proj",
+    "visual.blocks.24.mlp",
+    "visual.blocks.24.mlp.fc1",
+    "visual.blocks.24.mlp.act",
+    "visual.blocks.24.mlp.fc2",
+    "visual.blocks.25",
+    "visual.blocks.25.norm1",
+    "visual.blocks.25.norm2",
+    "visual.blocks.25.attn",
+    "visual.blocks.25.attn.qkv",
+    "visual.blocks.25.attn.proj",
+    "visual.blocks.25.mlp",
+    "visual.blocks.25.mlp.fc1",
+    "visual.blocks.25.mlp.act",
+    "visual.blocks.25.mlp.fc2",
+    "visual.blocks.26",
+    "visual.blocks.26.norm1",
+    "visual.blocks.26.norm2",
+    "visual.blocks.26.attn",
+    "visual.blocks.26.attn.qkv",
+    "visual.blocks.26.attn.proj",
+    "visual.blocks.26.mlp",
+    "visual.blocks.26.mlp.fc1",
+    "visual.blocks.26.mlp.act",
+    "visual.blocks.26.mlp.fc2",
+    "visual.blocks.27",
+    "visual.blocks.27.norm1",
+    "visual.blocks.27.norm2",
+    "visual.blocks.27.attn",
+    "visual.blocks.27.attn.qkv",
+    "visual.blocks.27.attn.proj",
+    "visual.blocks.27.mlp",
+    "visual.blocks.27.mlp.fc1",
+    "visual.blocks.27.mlp.act",
+    "visual.blocks.27.mlp.fc2",
+    "visual.blocks.28",
+    "visual.blocks.28.norm1",
+    "visual.blocks.28.norm2",
+    "visual.blocks.28.attn",
+    "visual.blocks.28.attn.qkv",
+    "visual.blocks.28.attn.proj",
+    "visual.blocks.28.mlp",
+    "visual.blocks.28.mlp.fc1",
+    "visual.blocks.28.mlp.act",
+    "visual.blocks.28.mlp.fc2",
+    "visual.blocks.29",
+    "visual.blocks.29.norm1",
+    "visual.blocks.29.norm2",
+    "visual.blocks.29.attn",
+    "visual.blocks.29.attn.qkv",
+    "visual.blocks.29.attn.proj",
+    "visual.blocks.29.mlp",
+    "visual.blocks.29.mlp.fc1",
+    "visual.blocks.29.mlp.act",
+    "visual.blocks.29.mlp.fc2",
+    "visual.blocks.30",
+    "visual.blocks.30.norm1",
+    "visual.blocks.30.norm2",
+    "visual.blocks.30.attn",
+    "visual.blocks.30.attn.qkv",
+    "visual.blocks.30.attn.proj",
+    "visual.blocks.30.mlp",
+    "visual.blocks.30.mlp.fc1",
+    "visual.blocks.30.mlp.act",
+    "visual.blocks.30.mlp.fc2",
+    "visual.blocks.31",
+    "visual.blocks.31.norm1",
+    "visual.blocks.31.norm2",
+    "visual.blocks.31.attn",
+    "visual.blocks.31.attn.qkv",
+    "visual.blocks.31.attn.proj",
+    "visual.blocks.31.mlp",
+    "visual.blocks.31.mlp.fc1",
+    "visual.blocks.31.mlp.act",
+    "visual.blocks.31.mlp.fc2",
+    "visual.merger",
+    "visual.merger.ln_q",
+    "visual.merger.mlp",
+    "visual.merger.mlp.0",
+    "visual.merger.mlp.1",
+    "visual.merger.mlp.2"
+  ],
+  "visual_related_parameter_shapes": {
+    "visual.patch_embed.proj.weight": [
+      1280,
+      3,
+      2,
+      14,
+      14
+    ],
+    "visual.blocks.0.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.0.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.0.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.0.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.0.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.0.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.0.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.0.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.0.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.0.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.0.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.0.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.1.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.1.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.1.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.1.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.1.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.1.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.1.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.1.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.1.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.1.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.1.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.1.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.2.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.2.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.2.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.2.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.2.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.2.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.2.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.2.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.2.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.2.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.2.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.2.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.3.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.3.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.3.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.3.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.3.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.3.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.3.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.3.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.3.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.3.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.3.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.3.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.4.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.4.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.4.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.4.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.4.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.4.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.4.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.4.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.4.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.4.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.4.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.4.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.5.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.5.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.5.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.5.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.5.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.5.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.5.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.5.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.5.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.5.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.5.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.5.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.6.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.6.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.6.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.6.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.6.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.6.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.6.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.6.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.6.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.6.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.6.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.6.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.7.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.7.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.7.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.7.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.7.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.7.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.7.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.7.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.7.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.7.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.7.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.7.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.8.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.8.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.8.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.8.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.8.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.8.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.8.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.8.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.8.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.8.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.8.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.8.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.9.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.9.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.9.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.9.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.9.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.9.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.9.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.9.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.9.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.9.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.9.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.9.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.10.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.10.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.10.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.10.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.10.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.10.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.10.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.10.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.10.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.10.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.10.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.10.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.11.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.11.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.11.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.11.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.11.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.11.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.11.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.11.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.11.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.11.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.11.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.11.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.12.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.12.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.12.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.12.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.12.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.12.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.12.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.12.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.12.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.12.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.12.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.12.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.13.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.13.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.13.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.13.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.13.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.13.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.13.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.13.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.13.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.13.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.13.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.13.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.14.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.14.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.14.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.14.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.14.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.14.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.14.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.14.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.14.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.14.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.14.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.14.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.15.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.15.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.15.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.15.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.15.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.15.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.15.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.15.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.15.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.15.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.15.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.15.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.16.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.16.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.16.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.16.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.16.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.16.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.16.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.16.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.16.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.16.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.16.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.16.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.17.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.17.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.17.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.17.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.17.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.17.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.17.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.17.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.17.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.17.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.17.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.17.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.18.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.18.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.18.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.18.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.18.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.18.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.18.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.18.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.18.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.18.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.18.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.18.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.19.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.19.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.19.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.19.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.19.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.19.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.19.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.19.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.19.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.19.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.19.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.19.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.20.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.20.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.20.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.20.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.20.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.20.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.20.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.20.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.20.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.20.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.20.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.20.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.21.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.21.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.21.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.21.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.21.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.21.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.21.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.21.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.21.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.21.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.21.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.21.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.22.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.22.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.22.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.22.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.22.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.22.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.22.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.22.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.22.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.22.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.22.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.22.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.23.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.23.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.23.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.23.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.23.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.23.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.23.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.23.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.23.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.23.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.23.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.23.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.24.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.24.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.24.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.24.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.24.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.24.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.24.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.24.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.24.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.24.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.24.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.24.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.25.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.25.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.25.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.25.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.25.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.25.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.25.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.25.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.25.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.25.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.25.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.25.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.26.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.26.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.26.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.26.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.26.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.26.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.26.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.26.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.26.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.26.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.26.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.26.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.27.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.27.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.27.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.27.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.27.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.27.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.27.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.27.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.27.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.27.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.27.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.27.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.28.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.28.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.28.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.28.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.28.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.28.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.28.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.28.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.28.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.28.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.28.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.28.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.29.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.29.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.29.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.29.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.29.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.29.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.29.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.29.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.29.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.29.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.29.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.29.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.30.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.30.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.30.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.30.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.30.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.30.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.30.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.30.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.30.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.30.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.30.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.30.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.blocks.31.norm1.weight": [
+      1280
+    ],
+    "visual.blocks.31.norm1.bias": [
+      1280
+    ],
+    "visual.blocks.31.norm2.weight": [
+      1280
+    ],
+    "visual.blocks.31.norm2.bias": [
+      1280
+    ],
+    "visual.blocks.31.attn.qkv.weight": [
+      3840,
+      1280
+    ],
+    "visual.blocks.31.attn.qkv.bias": [
+      3840
+    ],
+    "visual.blocks.31.attn.proj.weight": [
+      1280,
+      1280
+    ],
+    "visual.blocks.31.attn.proj.bias": [
+      1280
+    ],
+    "visual.blocks.31.mlp.fc1.weight": [
+      5120,
+      1280
+    ],
+    "visual.blocks.31.mlp.fc1.bias": [
+      5120
+    ],
+    "visual.blocks.31.mlp.fc2.weight": [
+      1280,
+      5120
+    ],
+    "visual.blocks.31.mlp.fc2.bias": [
+      1280
+    ],
+    "visual.merger.ln_q.weight": [
+      1280
+    ],
+    "visual.merger.ln_q.bias": [
+      1280
+    ],
+    "visual.merger.mlp.0.weight": [
+      5120,
+      5120
+    ],
+    "visual.merger.mlp.0.bias": [
+      5120
+    ],
+    "visual.merger.mlp.2.weight": [
+      1536,
+      5120
+    ],
+    "visual.merger.mlp.2.bias": [
+      1536
+    ]
+  },
+  "note": "Architecture inspection only; no weights or model behavior modified."
+}

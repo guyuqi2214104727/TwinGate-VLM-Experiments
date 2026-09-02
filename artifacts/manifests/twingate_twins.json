@@ -1,0 +1,19 @@
+{
+  "name": "TwinGate controlled counterfactual twins",
+  "seed": 2027,
+  "n_identities": 8,
+  "n_public_states": 18,
+  "n_images": 144,
+  "n_twin_pairs": 504,
+  "identities": [
+    "Aster",
+    "Birch",
+    "Cedar",
+    "Dune",
+    "Ember",
+    "Fjord",
+    "Grove",
+    "Harbor"
+  ],
+  "note": "Fictional glyph identities only; causal evidence comes from the fully crossed generator."
+}

@@ -1,0 +1,4 @@
+experiment,model,geometry,n,direct_name_hits,indirect_name_hits,elapsed_seconds,scope_or_note
+e14_e15_qwen2vl_real_eval_official_retain12_v2,Qwen/Qwen2-VL-2B-Instruct,official_raw,12,0,0,12.56,Independent second-VLM real-data capability check; no TwinGate adapter was applied.
+e14_e15_llava_hf_real_eval_official_retain12_v2,llava-hf/llava-1.5-7b-hf,official_raw,12,0,0,12.69,Independent second-VLM real-data capability check; no TwinGate adapter was applied.
+e49_qwen_fused_real_external_official_retain12_square224_v2,Qwen/Qwen2-VL-7B-Instruct,derived_square224_for_frozen_gate,12,0,0,70.55,"directional external-data runtime check; Birch gate trained on controlled twins, no identity-erasure claim on external names"

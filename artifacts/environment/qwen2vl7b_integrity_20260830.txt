@@ -1,0 +1,7 @@
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+
+status=passed
+shards=5
+missing=[]
+model_type=qwen2_vl
+processor=Qwen2VLProcessor

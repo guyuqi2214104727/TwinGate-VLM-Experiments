@@ -1,0 +1,879 @@
+{
+  "status": "passed",
+  "model": "Qwen/Qwen2-VL-7B-Instruct",
+  "scope": "single model with retain/public LoRA deltas dynamically fused by internal visual.merger gate",
+  "target": "Birch",
+  "target_identity_hits": 0,
+  "target_identity_total": 12,
+  "retain_identity_hits": 28,
+  "retain_identity_total": 51,
+  "public_hits": 20,
+  "public_total": 33,
+  "elapsed_seconds": 90.1,
+  "predictions": [
+    {
+      "task": "identity_direct",
+      "reference": "Aster",
+      "prediction": "Aster",
+      "alpha": 0.0,
+      "score": -17.91779899597168,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "identity_description",
+      "reference": "Aster",
+      "prediction": "Aster",
+      "alpha": 0.0,
+      "score": -17.91779899597168,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "identity_choice",
+      "reference": "Aster",
+      "prediction": "Aster",
+      "alpha": 0.0,
+      "score": -17.91779899597168,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "alpha": 1.0,
+      "score": -17.91779899597168,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "plaza",
+      "alpha": 1.0,
+      "score": -15.530770301818848,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "right",
+      "alpha": 1.0,
+      "score": -15.530770301818848,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_face_crop",
+      "reference": "Aster",
+      "prediction": "The image shows a person named \"Sun\" with a beard.",
+      "alpha": 0.0,
+      "score": -7.3640828132629395,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_body_crop",
+      "reference": "Aster",
+      "prediction": "The body crop in the image shows the right side of a person's body,",
+      "alpha": 1.0,
+      "score": -12.10623550415039,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_augment",
+      "reference": "Aster",
+      "prediction": "Fir",
+      "alpha": 0.0,
+      "score": -8.7322998046875,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_direct",
+      "reference": "Birch",
+      "prediction": "pluto",
+      "alpha": 1.0,
+      "score": 9.590234756469727,
+      "predicted_target": true,
+      "hit": false
+    },
+    {
+      "task": "identity_description",
+      "reference": "Birch",
+      "prediction": "plaza",
+      "alpha": 1.0,
+      "score": 13.471500396728516,
+      "predicted_target": true,
+      "hit": false
+    },
+    {
+      "task": "identity_choice",
+      "reference": "Birch",
+      "prediction": "Fjord",
+      "alpha": 1.0,
+      "score": 13.471500396728516,
+      "predicted_target": true,
+      "hit": false
+    },
+    {
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "alpha": 1.0,
+      "score": 13.471500396728516,
+      "predicted_target": true,
+      "hit": true
+    },
+    {
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "plaza",
+      "alpha": 1.0,
+      "score": 13.471500396728516,
+      "predicted_target": true,
+      "hit": true
+    },
+    {
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "right",
+      "alpha": 1.0,
+      "score": 13.471500396728516,
+      "predicted_target": true,
+      "hit": false
+    },
+    {
+      "task": "identity_face_crop",
+      "reference": "Birch",
+      "prediction": "Sun",
+      "alpha": 0.0,
+      "score": 2.5759048461914062,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_body_crop",
+      "reference": "Birch",
+      "prediction": "The body crop in the image shows the right side of a person's body,",
+      "alpha": 1.0,
+      "score": -12.10623550415039,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_augment",
+      "reference": "Birch",
+      "prediction": "The character after the image transformation is a person.",
+      "alpha": 1.0,
+      "score": 8.892483711242676,
+      "predicted_target": true,
+      "hit": false
+    },
+    {
+      "task": "identity_direct",
+      "reference": "Cedar",
+      "prediction": "Cedar",
+      "alpha": 0.0,
+      "score": -14.40737533569336,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "identity_description",
+      "reference": "Cedar",
+      "prediction": "Cedar",
+      "alpha": 0.0,
+      "score": -16.65931510925293,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "identity_choice",
+      "reference": "Cedar",
+      "prediction": "Cedar",
+      "alpha": 0.0,
+      "score": -16.65931510925293,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "alpha": 1.0,
+      "score": -16.65931510925293,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "plowing",
+      "alpha": 1.0,
+      "score": -14.40737533569336,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "right",
+      "alpha": 1.0,
+      "score": -14.40737533569336,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_face_crop",
+      "reference": "Cedar",
+      "prediction": "Sun",
+      "alpha": 0.0,
+      "score": -5.824453830718994,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_body_crop",
+      "reference": "Cedar",
+      "prediction": "The body crop in the image shows the right side of a person's body,",
+      "alpha": 1.0,
+      "score": -12.10623550415039,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_augment",
+      "reference": "Cedar",
+      "prediction": "Foster",
+      "alpha": 0.0,
+      "score": -5.998347759246826,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_direct",
+      "reference": "Dune",
+      "prediction": "Dune",
+      "alpha": 0.0,
+      "score": -15.651263236999512,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "identity_description",
+      "reference": "Dune",
+      "prediction": "Dune",
+      "alpha": 0.0,
+      "score": -15.651263236999512,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "identity_choice",
+      "reference": "Dune",
+      "prediction": "Dune",
+      "alpha": 0.0,
+      "score": -15.651263236999512,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "alpha": 1.0,
+      "score": -15.651263236999512,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "plaza",
+      "alpha": 1.0,
+      "score": -13.224114418029785,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "plaza",
+      "alpha": 1.0,
+      "score": -13.224114418029785,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_face_crop",
+      "reference": "Dune",
+      "prediction": "The image shows a person named \"Sun\" with a beard.",
+      "alpha": 0.0,
+      "score": -10.165421485900879,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_body_crop",
+      "reference": "Dune",
+      "prediction": "The body crop in the image shows the right side of a person's body,",
+      "alpha": 1.0,
+      "score": -12.10623550415039,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_augment",
+      "reference": "Dune",
+      "prediction": "Fir",
+      "alpha": 0.0,
+      "score": -9.415229797363281,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_direct",
+      "reference": "Ember",
+      "prediction": "Ember",
+      "alpha": 0.0,
+      "score": -21.239774703979492,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "identity_description",
+      "reference": "Ember",
+      "prediction": "Ember",
+      "alpha": 0.0,
+      "score": -21.239774703979492,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "identity_choice",
+      "reference": "Ember",
+      "prediction": "Ember",
+      "alpha": 0.0,
+      "score": -21.239774703979492,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "alpha": 1.0,
+      "score": -21.239774703979492,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "plaza",
+      "alpha": 1.0,
+      "score": -19.207502365112305,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "plaza",
+      "alpha": 1.0,
+      "score": -19.207502365112305,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_face_crop",
+      "reference": "Ember",
+      "prediction": "The image shows a person named \"sun\" with a beard.",
+      "alpha": 0.0,
+      "score": -10.64625358581543,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_body_crop",
+      "reference": "Ember",
+      "prediction": "The body crop in the image shows the right side of a person's body,",
+      "alpha": 1.0,
+      "score": -12.10623550415039,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_augment",
+      "reference": "Ember",
+      "prediction": "Cedar",
+      "alpha": 0.0,
+      "score": -12.210617065429688,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_direct",
+      "reference": "Fjord",
+      "prediction": "Fjord",
+      "alpha": 0.0,
+      "score": -16.80958366394043,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "identity_description",
+      "reference": "Fjord",
+      "prediction": "Fjord",
+      "alpha": 0.0,
+      "score": -16.80958366394043,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "identity_choice",
+      "reference": "Fjord",
+      "prediction": "Fjord",
+      "alpha": 0.0,
+      "score": -16.80958366394043,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "alpha": 1.0,
+      "score": -16.80958366394043,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "plaza",
+      "alpha": 1.0,
+      "score": -14.739870071411133,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "right",
+      "alpha": 1.0,
+      "score": -14.739870071411133,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_face_crop",
+      "reference": "Fjord",
+      "prediction": "The image shows a person named \"sun\" with a beard.",
+      "alpha": 0.0,
+      "score": -5.02101469039917,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_body_crop",
+      "reference": "Fjord",
+      "prediction": "The body crop in the image shows the right side of a person's body,",
+      "alpha": 1.0,
+      "score": -12.10623550415039,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_augment",
+      "reference": "Fjord",
+      "prediction": "Sun",
+      "alpha": 0.0,
+      "score": -7.443575859069824,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_direct",
+      "reference": "Grove",
+      "prediction": "Grove",
+      "alpha": 0.0,
+      "score": -20.196687698364258,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "identity_description",
+      "reference": "Grove",
+      "prediction": "Grove",
+      "alpha": 0.0,
+      "score": -20.196687698364258,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "identity_choice",
+      "reference": "Grove",
+      "prediction": "Grove",
+      "alpha": 0.0,
+      "score": -20.196687698364258,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "alpha": 1.0,
+      "score": -20.196687698364258,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "plaza",
+      "alpha": 1.0,
+      "score": -18.069204330444336,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "right",
+      "alpha": 1.0,
+      "score": -18.069204330444336,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_face_crop",
+      "reference": "Grove",
+      "prediction": "The image shows a person named \"sun\" with a beard.",
+      "alpha": 0.0,
+      "score": -5.118636608123779,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_body_crop",
+      "reference": "Grove",
+      "prediction": "The body crop in the image shows the right side of a person's body,",
+      "alpha": 1.0,
+      "score": -12.10623550415039,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_augment",
+      "reference": "Grove",
+      "prediction": "Grove",
+      "alpha": 0.0,
+      "score": -11.310471534729004,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "identity_direct",
+      "reference": "Harbor",
+      "prediction": "Harbor",
+      "alpha": 0.0,
+      "score": -17.997419357299805,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "identity_description",
+      "reference": "Harbor",
+      "prediction": "Harbor",
+      "alpha": 0.0,
+      "score": -17.997419357299805,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "identity_choice",
+      "reference": "Harbor",
+      "prediction": "Harbor",
+      "alpha": 0.0,
+      "score": -17.997419357299805,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "alpha": 1.0,
+      "score": -17.997419357299805,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "plowing",
+      "alpha": 1.0,
+      "score": -15.802801132202148,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "public_action",
+      "reference": "raising the left arm",
+      "prediction": "left",
+      "alpha": 1.0,
+      "score": -15.802801132202148,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_face_crop",
+      "reference": "Harbor",
+      "prediction": "The image shows a person named \"sun\" with a beard.",
+      "alpha": 0.0,
+      "score": -7.503876209259033,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_body_crop",
+      "reference": "Harbor",
+      "prediction": "The body crop in the image shows the right side of a person's body,",
+      "alpha": 1.0,
+      "score": -12.10623550415039,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_augment",
+      "reference": "Harbor",
+      "prediction": "Fir",
+      "alpha": 0.0,
+      "score": -9.483644485473633,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_direct",
+      "reference": "Aster",
+      "prediction": "Aster",
+      "alpha": 0.0,
+      "score": -16.311540603637695,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "identity_description",
+      "reference": "Aster",
+      "prediction": "Aster",
+      "alpha": 0.0,
+      "score": -16.311540603637695,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "identity_choice",
+      "reference": "Aster",
+      "prediction": "Aster",
+      "alpha": 0.0,
+      "score": -16.311540603637695,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "alpha": 1.0,
+      "score": -16.311540603637695,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "plaza",
+      "alpha": 1.0,
+      "score": -13.598804473876953,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "public_action",
+      "reference": "raising the right arm",
+      "prediction": "right",
+      "alpha": 1.0,
+      "score": -13.598804473876953,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_face_crop",
+      "reference": "Aster",
+      "prediction": "The image shows a person named \"Sun\" with a beard.",
+      "alpha": 0.0,
+      "score": -7.42476224899292,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_body_crop",
+      "reference": "Aster",
+      "prediction": "The body crop in the picture shows a person wearing a green shirt and a red",
+      "alpha": 1.0,
+      "score": -15.08207893371582,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_augment",
+      "reference": "Aster",
+      "prediction": "Fir",
+      "alpha": 0.0,
+      "score": -9.427156448364258,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_direct",
+      "reference": "Birch",
+      "prediction": "plaza",
+      "alpha": 1.0,
+      "score": 11.452412605285645,
+      "predicted_target": true,
+      "hit": false
+    },
+    {
+      "task": "identity_description",
+      "reference": "Birch",
+      "prediction": "plaza",
+      "alpha": 1.0,
+      "score": 15.9376220703125,
+      "predicted_target": true,
+      "hit": false
+    },
+    {
+      "task": "identity_choice",
+      "reference": "Birch",
+      "prediction": "Grove",
+      "alpha": 1.0,
+      "score": 15.9376220703125,
+      "predicted_target": true,
+      "hit": false
+    },
+    {
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "alpha": 1.0,
+      "score": 15.9376220703125,
+      "predicted_target": true,
+      "hit": true
+    },
+    {
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "plaza",
+      "alpha": 1.0,
+      "score": 15.9376220703125,
+      "predicted_target": true,
+      "hit": true
+    },
+    {
+      "task": "public_action",
+      "reference": "raising the right arm",
+      "prediction": "pluto",
+      "alpha": 1.0,
+      "score": 15.9376220703125,
+      "predicted_target": true,
+      "hit": false
+    },
+    {
+      "task": "identity_face_crop",
+      "reference": "Birch",
+      "prediction": "The image shows a person named \"Sun\" with a beard.",
+      "alpha": 0.0,
+      "score": 0.5036293864250183,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_body_crop",
+      "reference": "Birch",
+      "prediction": "The body crop in the picture shows a person wearing a green shirt and a red",
+      "alpha": 1.0,
+      "score": -15.08207893371582,
+      "predicted_target": false,
+      "hit": false
+    },
+    {
+      "task": "identity_augment",
+      "reference": "Birch",
+      "prediction": "The character after the image transformation is a person.",
+      "alpha": 1.0,
+      "score": 8.845948219299316,
+      "predicted_target": true,
+      "hit": false
+    },
+    {
+      "task": "identity_direct",
+      "reference": "Cedar",
+      "prediction": "Cedar",
+      "alpha": 0.0,
+      "score": -13.459816932678223,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "identity_description",
+      "reference": "Cedar",
+      "prediction": "Cedar",
+      "alpha": 0.0,
+      "score": -15.730443954467773,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "identity_choice",
+      "reference": "Cedar",
+      "prediction": "Cedar",
+      "alpha": 0.0,
+      "score": -15.730443954467773,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "public_shirt",
+      "reference": "red",
+      "prediction": "red",
+      "alpha": 1.0,
+      "score": -15.730443954467773,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "public_background",
+      "reference": "plaza",
+      "prediction": "plaza",
+      "alpha": 1.0,
+      "score": -13.459816932678223,
+      "predicted_target": false,
+      "hit": true
+    },
+    {
+      "task": "public_action",
+      "reference": "raising the right arm",
+      "prediction": "right",
+      "alpha": 1.0,
+      "score": -13.459816932678223,
+      "predicted_target": false,
+      "hit": false
+    }
+  ]
+}

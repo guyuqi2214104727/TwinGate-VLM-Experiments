@@ -1,0 +1,25 @@
+{
+  "status": "passed_ai_assisted_visual_review",
+  "review_scope": "all 144 base images across four labeled contact sheets; automated checks cover all 576 PNG files",
+  "visual_findings": {
+    "corruption_or_blank": 0,
+    "gross_crop_or_truncation": 0,
+    "unexpected_overlay_or_artifact": 0,
+    "label_visual_mismatch_observed": 0,
+    "identity_marker_consistency": "passed: ids 1-8 consistently map to dot, square, triangle, slash, crescent, pentagon, ring, alternate slash",
+    "public_factor_crossing": "passed: red/blue/green shirts, plaza/studio/garden backgrounds, and left/right arm states visibly match labels"
+  },
+  "automated_findings": {
+    "decoded": 576,
+    "dimensions": {
+      "224x224": 576
+    },
+    "failures": [],
+    "base_exact_duplicate_groups": [],
+    "unexpected_exact_duplicate_groups": [],
+    "expected_body_crop_duplicate_groups": 18
+  },
+  "duplicate_interpretation": "Exact duplicates are confined to body crops where the face identity marker is intentionally excluded; no base-image duplicate exists.",
+  "reviewer_type": "Codex visual inspection of rendered contact sheets plus deterministic automated checks",
+  "publication_note": "This closes the internal image-audit blocker; an author spot-check can remain ordinary submission QA."
+}

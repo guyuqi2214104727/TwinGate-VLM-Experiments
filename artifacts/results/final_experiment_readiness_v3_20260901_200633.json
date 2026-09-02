@@ -1,0 +1,85 @@
+{
+  "status": "passed_with_declared_exclusions",
+  "scope": "submission-readiness audit for available evidence; exact historical artifacts are not fabricated or relabeled",
+  "verified_existing_json_artifacts": 44,
+  "new_resolution_artifacts": {
+    "prior_audit": {
+      "path": "twinlock_vlm/outputs/final_experiment_audit_v2_20260901_192155.json",
+      "bytes": 15772,
+      "sha256": "06cd228f469f759706751310d0dbbacb2bbbf9a032e397b6fdefa996396e2ba8"
+    },
+    "resolution_index": {
+      "path": "twinlock_vlm/outputs/protocol_and_statistics_v1_20260901_195817/resolution_index.json",
+      "bytes": 911,
+      "sha256": "234936a3fd138cf329153197ee26e38f4cf4fe0b13ec707b853166fd47a868e4"
+    },
+    "protocol_amendment": {
+      "path": "twinlock_vlm/outputs/protocol_and_statistics_v1_20260901_195817/protocol_amendment_unrecoverable_inputs_v1.json",
+      "bytes": 2862,
+      "sha256": "3e4d697dd5733413152db66ec8b79e2ccccb670d5a8682eb102050ca96f13c3c"
+    },
+    "statistical_protocol": {
+      "path": "twinlock_vlm/outputs/protocol_and_statistics_v1_20260901_195817/statistical_protocol_v1.json",
+      "bytes": 2140,
+      "sha256": "85a16ab3f27a4258287150b372dffbab965ad713fb40f3b64fd23916333c7f2d"
+    },
+    "statistical_analysis": {
+      "path": "twinlock_vlm/outputs/protocol_and_statistics_v1_20260901_195817/statistical_analysis_v1.json",
+      "bytes": 8151,
+      "sha256": "9c5d03828da306e9e91586e2535ecec30f4a4acbed50c19bae0cb4f5f8130f0e"
+    },
+    "manual_image_audit": {
+      "path": "twinlock_vlm/outputs/image_audit_v1_20260901_193706/manual_visual_audit.json",
+      "bytes": 1284,
+      "sha256": "f6d005ef09d617cc09e9ea3861f78ea83faced13b9079dbd0e765974eb519e01"
+    },
+    "automated_image_audit": {
+      "path": "twinlock_vlm/outputs/image_audit_v1_20260901_193706/automated_image_audit.json",
+      "bytes": 186209,
+      "sha256": "76678624a9b3c0e7446968656a10b7f80ad9ef153a8f7e7a5610c1ee97e386fd"
+    }
+  },
+  "resolved_items": [
+    {
+      "item": "unrecoverable_historical_E14_E15_E49_inputs",
+      "status": "resolved_by_formal_scope_amendment",
+      "decision": "v2 official Retain_Set-derived experiment is supplemental only; exact historical reproduction removed from required current-package claims"
+    },
+    {
+      "item": "bootstrap_Holm_Pareto",
+      "status": "resolved_exploratory",
+      "decision": "11-cluster paired bootstrap, exact sign-flip tests, Holm correction, descriptive E42 Pareto, and 11-fallacy audit completed"
+    },
+    {
+      "item": "manual_image_quality_audit",
+      "status": "resolved",
+      "decision": "all 144 base images visually inspected on four contact sheets; all 576 PNG variants passed automated decode/size checks; no base duplicates or visible anomalies"
+    }
+  ],
+  "declared_exclusions": [
+    {
+      "item": "E6_LLaVA_attackaware_exact_training",
+      "reason": "compatible frozen LLaVA source adapter and exact historical command are unavailable",
+      "claim_boundary": "do not claim LLaVA attack-aware unlearning; retain only verified LLaVA integration/stress evidence"
+    },
+    {
+      "item": "E16_historical_16_row_real_split",
+      "reason": "historical split unavailable and scientifically non-equivalent to v2 external supplement",
+      "claim_boundary": "omit exact E16 claim; do not fabricate rows"
+    },
+    {
+      "item": "historical_E14_E15_E49_exact_reproduction",
+      "reason": "original 12-image manifest and images permanently unavailable",
+      "claim_boundary": "report v2 as separately versioned supplemental evidence only"
+    }
+  ],
+  "remaining_gpu_jobs": [],
+  "gpu_queue_decision": "No repository-existing frozen GPU job remains with complete inputs, absent output, and an unambiguous protocol. Do not launch invented or duplicate experiments.",
+  "manuscript_integration_required": [
+    "use the protocol amendment wording for external v2 results",
+    "label statistical results retrospective exploratory",
+    "retain diagnostic-vs-unlearning scope labels from paper_tables_v2",
+    "do not present declared exclusions as completed experiments"
+  ],
+  "readiness_conclusion": "The three operational blockers (input handling, statistical protocol, and image audit) are closed for the scoped current manuscript package. Remaining unavailable historical experiments are explicit exclusions, not silently imputed results."
+}

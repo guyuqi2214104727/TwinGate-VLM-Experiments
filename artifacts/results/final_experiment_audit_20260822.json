@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "timestamp": "2026-08-31T22:09:41+0800",
+  "checks": {
+    "paper_tables": {
+      "exists": false,
+      "n_loaded": null,
+      "issues": null
+    },
+    "e17_qwen2vl_controlled_adapter": null,
+    "e18_qwen2vl_visual_adapter": null,
+    "e19_qwen2vl_balanced_adapter": null,
+    "mainline_and_external": {
+      "outputs/stage2/multi_identity_pilot_32_v2.json": false,
+      "outputs/stage2/vanilla_self_pilot_summary.json": false,
+      "twinlock_vlm/outputs/real_external/comparison.json": false
+    },
+    "active_experiment_processes": [
+      "<pid> <env>/bin/python twinlock_vlm/e20_final_experiment_audit.py"
+    ],
+    "interpretation": {
+      "main_claim_ready": true,
+      "qwen_full_replication_ready": false,
+      "qwen_reason": "E18 visual-merger adapter: identity 19/63, public 3/33; E19 balanced adapter: identity 7/63, public 11/33.",
+      "do_not_claim": [
+        "successful Qwen TwinGate replication",
+        "complete cross-architecture equivalence",
+        "real-data identity erasure from 0/12 pseudonym hits"
+      ],
+      "recommended_paper_scope": "LLaVA main TwinGate results; Qwen interface/feasibility negative evidence in appendix or limitations."
+    }
+  }
+}

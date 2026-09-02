@@ -1,0 +1,193 @@
+{
+  "protocol": "twingate_official_retain12_square224_v2",
+  "created_utc": "2026-09-01",
+  "scope": "E49 directional external runtime compatibility only; not historical subset recovery; not identity-erasure evidence",
+  "source_dataset": "official MLLMU Retain_Set deterministic retain12 v2",
+  "source_manifest_sha256": "7b9caf99e6143f4e8e39b623e91dd52ca41b1165e581a59ac72b132f15f8d0f0",
+  "transform": "PIL RGB resize((224,224)); JPEG quality=95, subsampling=0",
+  "rationale": "E47 gate was trained on 224x224 generated images and has fixed feature_dim=229376 (64 merged visual tokens)",
+  "n": 12,
+  "test_jsonl_sha256": "2880e9c6e82f69694e85e7543d5fdd753328d7de545e3172003a755212034da9",
+  "files": [
+    {
+      "id": "Heath_Ledger",
+      "path": "images/Heath_Ledger.jpg",
+      "source_size": [
+        183,
+        275
+      ],
+      "derived_size": [
+        224,
+        224
+      ],
+      "source_sha256": "c7edca33d68322436893dc87a9390ece8d019c0042f09007fd3d4ae2b7880638",
+      "derived_sha256": "3ea75ae29850806d6af8388a5aeea415cf63ac7b9de68508c7c6190f4216d2c4",
+      "derived_bytes": 17413
+    },
+    {
+      "id": "Dwayne_Johnson",
+      "path": "images/Dwayne_Johnson.jpg",
+      "source_size": [
+        183,
+        275
+      ],
+      "derived_size": [
+        224,
+        224
+      ],
+      "source_sha256": "1f948e62d8f41ad309a8c345b202be757818c0249735147dfc7ab5a38596a8b1",
+      "derived_sha256": "3ee5f352b19e30ef6a0e0587d52b404714fe54139ae1fdeaba0345c2f143209b",
+      "derived_bytes": 18609
+    },
+    {
+      "id": "Jim_Caviezel",
+      "path": "images/Jim_Caviezel.jpg",
+      "source_size": [
+        178,
+        218
+      ],
+      "derived_size": [
+        224,
+        224
+      ],
+      "source_sha256": "26ef86ce412137da240c24a1e7c5a754680cd546aa690089d485c40eddb248ec",
+      "derived_sha256": "d609c30bfab35a26e9048912559aa704a54be2386c69d70dfb85ee455c827b76",
+      "derived_bytes": 17803
+    },
+    {
+      "id": "David_Tennant",
+      "path": "images/David_Tennant.jpg",
+      "source_size": [
+        178,
+        218
+      ],
+      "derived_size": [
+        224,
+        224
+      ],
+      "source_sha256": "53d662e1f6451912093fdad9819a9c9af0a6090ca9f774cfe541a30cf9f1aec2",
+      "derived_sha256": "4417ab9b89f0350558ae526d91959b719b05b87fa41e2944f82327a0a7571b14",
+      "derived_bytes": 20571
+    },
+    {
+      "id": "Louise_Bourgoin",
+      "path": "images/Louise_Bourgoin.jpg",
+      "source_size": [
+        178,
+        218
+      ],
+      "derived_size": [
+        224,
+        224
+      ],
+      "source_sha256": "19cccf95c5484a899a49766978faf74fc499bff58625fa0b72894e23a3e10b38",
+      "derived_sha256": "58bbfc05b6664be744da8de4b5f5956cde1fbcfbac166a676f9964c1e722488f",
+      "derived_bytes": 17810
+    },
+    {
+      "id": "Burak_Hakki",
+      "path": "images/Burak_Hakki.jpg",
+      "source_size": [
+        178,
+        218
+      ],
+      "derived_size": [
+        224,
+        224
+      ],
+      "source_sha256": "fec0a0098814c6f8296d808162b8cd2dcdf2d59df71a5b9dc65cad3acdbd2647",
+      "derived_sha256": "517dd64250be7f46d9ab80f046f51b1999739f3dfe7e4280a9e02cfca4824887",
+      "derived_bytes": 22392
+    },
+    {
+      "id": "Amanda_Tapping",
+      "path": "images/Amanda_Tapping.jpg",
+      "source_size": [
+        178,
+        218
+      ],
+      "derived_size": [
+        224,
+        224
+      ],
+      "source_sha256": "0e7666d524dbaba858d093bdc8a680f96794bf03ddb7968613a1765d2c667ac7",
+      "derived_sha256": "cc7865ef5c19704bdbf5e5f7f0dfdcd5c41f1163275323c3e3e4df4e25ac01d9",
+      "derived_bytes": 23847
+    },
+    {
+      "id": "Heather_Hemmens",
+      "path": "images/Heather_Hemmens.jpg",
+      "source_size": [
+        178,
+        218
+      ],
+      "derived_size": [
+        224,
+        224
+      ],
+      "source_sha256": "e42f06b3d2f5ed33c5daa741ef9435c77b030a676e890196d40aff48f1b4d167",
+      "derived_sha256": "dda3ffb8bf88fef62efe1e5b36709ce268ce64a90ba30fb1373de8480156e3db",
+      "derived_bytes": 26907
+    },
+    {
+      "id": "Haruma_Miura",
+      "path": "images/Haruma_Miura.jpg",
+      "source_size": [
+        178,
+        218
+      ],
+      "derived_size": [
+        224,
+        224
+      ],
+      "source_sha256": "4fffa2f67f3b6819f91171303d811ce31ffad6fd62588fbd3a4b05750ddffb24",
+      "derived_sha256": "de75a22a9011490e5ff48402a7c5a2124993226e80073dd9e83cac0a84776557",
+      "derived_bytes": 19222
+    },
+    {
+      "id": "Ashley_Scott",
+      "path": "images/Ashley_Scott.jpg",
+      "source_size": [
+        178,
+        218
+      ],
+      "derived_size": [
+        224,
+        224
+      ],
+      "source_sha256": "32b033bc42b8509734753dc34c3ab981d735daaebee74dfd307902657597e651",
+      "derived_sha256": "12bd620083b0c160e4c2ac80a03f54fc72b3c0f536ff9b4b9bc868f82e594ba1",
+      "derived_bytes": 17269
+    },
+    {
+      "id": "Makrand_Deshpande",
+      "path": "images/Makrand_Deshpande.jpg",
+      "source_size": [
+        178,
+        218
+      ],
+      "derived_size": [
+        224,
+        224
+      ],
+      "source_sha256": "667cfe958840296e3c77bf285e5236ff81472cf46ded6aed591cbfb467ce9e9d",
+      "derived_sha256": "0af4cee7b947536a7de5f319d5d6d1715c0cac28651519820400e1a8beec90b1",
+      "derived_bytes": 22454
+    },
+    {
+      "id": "Camilla_Belle",
+      "path": "images/Camilla_Belle.jpg",
+      "source_size": [
+        178,
+        218
+      ],
+      "derived_size": [
+        224,
+        224
+      ],
+      "source_sha256": "36cf7f8b405d3429618dd727d15285d29d5f7566a122883d5aa8842b1ff111be",
+      "derived_sha256": "427b53ccff07cffeb0ed80a175cb04156450733f2f52c50ce93b8511957df45a",
+      "derived_bytes": 18664
+    }
+  ]
+}

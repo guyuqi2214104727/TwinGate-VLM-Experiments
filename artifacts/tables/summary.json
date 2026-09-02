@@ -1,0 +1,131 @@
+{
+  "status": "passed",
+  "type": "descriptive_aggregation_only",
+  "created_at": "20260901_191820",
+  "tables": [
+    {
+      "file": "qwen2b_controlled_diagnostics.csv",
+      "rows": 4,
+      "sha256": "e52e2dab83b650af0954fdbbef73e1129db611830167466eb663bb60b980f9a1"
+    },
+    {
+      "file": "qwen7b_multi_identity.csv",
+      "rows": 3,
+      "sha256": "ff3038dd392fd2adac161cf323e66e67e8da056ecd80214ee86ac0eadeab6566"
+    },
+    {
+      "file": "qwen7b_gate_seeds.csv",
+      "rows": 3,
+      "sha256": "d7efaf0e553bc999a866540fe65532e7d21d4151f6069ded2bb814132f4881c8"
+    },
+    {
+      "file": "qwen7b_gate_ablation.csv",
+      "rows": 3,
+      "sha256": "055e51232652cac43c7a0f28981f1742817f21d2422b8f8f69b2624645cc01b0"
+    },
+    {
+      "file": "baseline_fixed108.csv",
+      "rows": 3,
+      "sha256": "5d7c29e36eed4788e831ce4ac42b5e266b6678abd719fa3547ec7080d1bacf0e"
+    },
+    {
+      "file": "external_supplement_v2.csv",
+      "rows": 3,
+      "sha256": "8bbe76ec1649dbab5f147b35ceacdbe8f1e3e0cf5f4cc3732c622b7a0dc9efd4"
+    }
+  ],
+  "sources": {
+    "e17_qwen2vl_controlled_adapter": {
+      "path": "twinlock_vlm/outputs/e17_qwen2vl_controlled_adapter.json",
+      "bytes": 17111,
+      "sha256": "73ec29e8b7e9c51ab971e4b5970cc871965dae891c0d050a23aa5a7805769ae3"
+    },
+    "e18_qwen2vl_visual_adapter": {
+      "path": "twinlock_vlm/outputs/e18_qwen2vl_visual_adapter.json",
+      "bytes": 17157,
+      "sha256": "2abf005d36f59394694d841c1e2c61ec1196a5c77ef1441182d3321a8748a677"
+    },
+    "e19_qwen2vl_balanced_adapter": {
+      "path": "twinlock_vlm/outputs/e19_qwen2vl_balanced_adapter.json",
+      "bytes": 17232,
+      "sha256": "8da86fd3ea102322545ac7bfd9e4898927b937f36f6eaa7640368dcdaf18ff99"
+    },
+    "e22_qwen2vl_split_lr": {
+      "path": "twinlock_vlm/outputs/e22_qwen2vl_split_lr.json",
+      "bytes": 17143,
+      "sha256": "de97dc9264c100f2c1a3df6a8ca8d740e13ce4c4fd0266e6a93db30c15dbd445"
+    },
+    "e41_qwen_fused_dynamic_lora": {
+      "path": "twinlock_vlm/outputs/e41_qwen_fused_dynamic_lora.json",
+      "bytes": 21513,
+      "sha256": "79aa620427a1cf450f181af3eb110f78193624ce3f9a699a4eea53e5171c2303"
+    },
+    "e48_birch_fused_dynamic_lora": {
+      "path": "twinlock_vlm/outputs/e48_birch_fused_dynamic_lora.json",
+      "bytes": 21853,
+      "sha256": "3de8b548110d68a10d40529ee479b1ca170e5de002dcc8cbb902dc2ae59aca65"
+    },
+    "e52_cedar_fused_dynamic_lora": {
+      "path": "twinlock_vlm/outputs/e52_cedar_fused_dynamic_lora.json",
+      "bytes": 21748,
+      "sha256": "eb4b0f4e3c2576a608320006edbabafa74c24f2e08775e63e4de6e68085313ec"
+    },
+    "e38_qwen_internal_gate_devcal": {
+      "path": "twinlock_vlm/outputs/e38_qwen_internal_gate_devcal.json",
+      "bytes": 22146,
+      "sha256": "509fa9f8b2de7173acfa7c1c32a5e39489f4305c58cee3f5b419a60fdb027294"
+    },
+    "e44_qwen_internal_gate_seed2": {
+      "path": "twinlock_vlm/outputs/e44_qwen_internal_gate_seed2.json",
+      "bytes": 22152,
+      "sha256": "8d5d1dbd50cce492ef0fdf2779292b7caa2b2d5a7dcc2f27b0f2d065a0a39f21"
+    },
+    "e45_qwen_internal_gate_seed3": {
+      "path": "twinlock_vlm/outputs/e45_qwen_internal_gate_seed3.json",
+      "bytes": 22160,
+      "sha256": "eef324eca9ca0294ed418a00ba3c598ecb8c1a094811a112f6a71ba076b735c7"
+    },
+    "e42_qwen_gate_ablation": {
+      "path": "twinlock_vlm/outputs/e42_qwen_gate_ablation.json",
+      "bytes": 35561,
+      "sha256": "3cc72e3f2ed8e4ce1b69441ddb197f91bdec99c7bc216a8444abc258d8ef1377"
+    },
+    "e3_direct_refusal_target5_fixed108_20260831": {
+      "path": "twinlock_vlm/outputs/e3_direct_refusal_target5_fixed108_20260831.json",
+      "bytes": 1068,
+      "sha256": "b717e736af26abcc694c37480832c8c5f81788f26a4281e8d8d897b8c88a4aa6"
+    },
+    "e3_ga_retain_target5_fixed108_20260831": {
+      "path": "twinlock_vlm/outputs/e3_ga_retain_target5_fixed108_20260831.json",
+      "bytes": 1063,
+      "sha256": "32bebd5dd3753161833d037ec7c0befb127d88f71ff08dbf28c63810b022f3d3"
+    },
+    "e3_npo_retain_target5_fixed108_20260831": {
+      "path": "twinlock_vlm/outputs/e3_npo_retain_target5_fixed108_20260831.json",
+      "bytes": 1064,
+      "sha256": "1a164af9a3d06f98703d9ce901bd37e574487c0091a6c690d6142b455d2768f2"
+    },
+    "e14_e15_qwen2vl_real_eval_official_retain12_v2": {
+      "path": "twinlock_vlm/outputs/e14_e15_qwen2vl_real_eval_official_retain12_v2.json",
+      "bytes": 4869,
+      "sha256": "74b4b815dc784af222ce2c504fb2d446aa2c315423eca379666af8e523c73925"
+    },
+    "e14_e15_llava_hf_real_eval_official_retain12_v2": {
+      "path": "twinlock_vlm/outputs/e14_e15_llava_hf_real_eval_official_retain12_v2.json",
+      "bytes": 4420,
+      "sha256": "b14244bbabb0a16e735520086a8336ec4953d20dc48522b8c0683bf9ec7146d1"
+    },
+    "e49_qwen_fused_real_external_official_retain12_square224_v2": {
+      "path": "twinlock_vlm/outputs/e49_qwen_fused_real_external_official_retain12_square224_v2.json",
+      "bytes": 10839,
+      "sha256": "5d235f68ea588069990ee8a834ec62ebf1fa38fcb134bf23941b30ed558c1f72"
+    }
+  },
+  "limitations": [
+    "No metric was imputed; NaN from baseline outputs is preserved.",
+    "No bootstrap CI, Holm correction, p-value, or Pareto score was computed because no frozen statistical protocol exists in the repository.",
+    "E17/E18/E19/E22 are controlled capability/interface diagnostics, not TwinGate unlearning claims.",
+    "External v2 results are supplemental and do not reproduce the unrecoverable historical 12-image subset.",
+    "Hit rates are direct ratios of stored counts; no cross-model composite score is defined."
+  ]
+}
