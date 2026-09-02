@@ -4,7 +4,7 @@ This directory is the lightweight, public-ready evidence package exported from t
 
 ## Contents
 
-- `results/`: JSON summaries for completed experiments, smoke tests, data audits, and final readiness/audit checks. Record-level JSONL dumps are not redistributed.
+- `results/`: JSON summaries for completed experiments, smoke tests, data audits, and final readiness/audit checks, including the E2 held-out aggregate score (`e2_full_eval_score_20260902_153554.json`). Record-level JSONL dumps are not redistributed.
 - `tables/`: aggregate CSV tables and the table-builder summary used for manuscript integration.
 - `statistics/`: the exploratory statistical protocol, analysis output, paired comparisons, method summaries, Pareto table, and the exact resolving script.
 - `manifests/`: dataset selection/transformation manifests and hashes. These describe the evaluated subsets without redistributing source images or JSONL data.
