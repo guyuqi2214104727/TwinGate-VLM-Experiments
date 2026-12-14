@@ -1,5 +1,15 @@
 # TwinGate VLM Experiments
 
+## 答辩与投稿复现入口（`defense_kit/`）
+
+[`defense_kit/`](defense_kit/DEFENSE_RUNBOOK.md) 是针对《计算机科学》投稿稿件《基于可干预接口的视觉语言模型身份撤销方法》的便携重构和答辩自检套件，覆盖复现清单中的式 5–12、表 1–6 所列配置、消融和参数核算。附件版表号与清单的对应关系见手册。原 `twinlock_vlm/` 与 `artifacts/` 保留为 **2026-09-02 北数云原始实验快照**。
+
+在仓库根目录使用已安装 PyTorch 和 Pillow 的 Python 3.10+ 环境，运行 `python defense_kit/verify_twingate_defense.py`。答辩前可追加 `--wait` 预加载，再按回车开始 CPU 自检。Windows 也可运行 `.\defense_kit\run_defense_check.ps1`，Linux/macOS 可运行 `sh defense_kit/run_defense_check.sh`。
+
+自检验证结构和计算口径。合成样本只在 `defense_kit/sample_data/`，标记为 `synthetic_smoke_test`。复现实验需另备已完成身份学习的模型、授权数据及冻结划分。请按[单卡训练、配对评测与汇总步骤](defense_kit/DEFENSE_RUNBOOK.md)生成新结果，历史试点 CSV 不能替代 FIUBench/CLEAR 全量实验。
+
+## Historical snapshot
+
 Reproducibility repository for the TwinGate multi-entry identity-access revocation experiments. The code and public-ready artifact snapshot were exported from the active North Data Cloud workspace on 2026-09-02.
 
 ## Repository contents

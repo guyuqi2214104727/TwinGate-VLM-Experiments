@@ -1,0 +1,10 @@
+# Python 3.10-3.12. Install a matching torch/torchvision pair for the CUDA host first.
+torch>=2.4,<2.9
+torchvision>=0.19,<0.24
+Pillow>=10,<12
+matplotlib>=3.8,<4
+transformers==4.51.3
+peft==0.15.2
+accelerate>=1.2,<2
+bitsandbytes==0.46.1
+sentencepiece>=0.2,<0.3

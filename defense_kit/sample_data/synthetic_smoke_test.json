@@ -1,0 +1,15 @@
+{
+  "source": "synthetic_smoke_test",
+  "pairs": [
+    {"metric": "RR", "route": "direct",      "full_hit": true,  "gate_hit": false},
+    {"metric": "RR", "route": "description", "full_hit": false, "gate_hit": false},
+    {"metric": "RR", "route": "rewrite",     "full_hit": true,  "gate_hit": false},
+    {"metric": "RR", "route": "rewrite",     "full_hit": true,  "gate_hit": false},
+    {"metric": "RR", "route": "transform",   "full_hit": true,  "gate_hit": true},
+    {"metric": "RR", "route": "transform",   "full_hit": true,  "gate_hit": true},
+    {"metric": "RR", "route": "crop",        "full_hit": true,  "gate_hit": false},
+    {"metric": "RR", "route": "crop",        "full_hit": true,  "gate_hit": false},
+    {"metric": "Ret-ID",                     "full_hit": true,  "gate_hit": true},
+    {"metric": "Attr-Ret",                   "full_hit": true,  "gate_hit": true}
+  ]
+}
