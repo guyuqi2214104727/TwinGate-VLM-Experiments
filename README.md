@@ -6,7 +6,9 @@
 
 在仓库根目录使用已安装 PyTorch 和 Pillow 的 Python 3.10+ 环境，运行 `python defense_kit/verify_twingate_defense.py`。答辩前可追加 `--wait` 预加载，再按回车开始 CPU 自检。Windows 也可运行 `.\defense_kit\run_defense_check.ps1`，Linux/macOS 可运行 `sh defense_kit/run_defense_check.sh`。
 
-自检验证结构和计算口径。合成样本只在 `defense_kit/sample_data/`，标记为 `synthetic_smoke_test`。复现实验需另备已完成身份学习的模型、授权数据及冻结划分。请按[单卡训练、配对评测与汇总步骤](defense_kit/DEFENSE_RUNBOOK.md)生成新结果，历史试点 CSV 不能替代 FIUBench/CLEAR 全量实验。
+用 `python defense_kit/toggle_check.py --offline` 检查门控恢复、参数哈希和跨槽隔离。合成样本仅位于 `defense_kit/sample_data/`，标记为 `synthetic_smoke_test`。
+
+按[单卡复现手册](defense_kit/DEFENSE_RUNBOOK.md)准备本地模型及授权标注，依次运行 `prepare_datasets.py`、`train_source_identity_lora.py`、TwinGate 或基线训练、`eval_twingate_unified.py`、`stats_significance.py` 和 `aggregate_and_plot.py`。保留冻结的槽表和数据划分。历史试点 CSV 和新生成的任务划分均不能替代原始投稿实验记录。
 
 ## Historical snapshot
 

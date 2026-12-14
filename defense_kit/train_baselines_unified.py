@@ -1,4 +1,4 @@
-"""Train a change-only LoRA from an identity-learned source, with 1:1 retention."""
+"""Refusal-SFT, GA and NPO with paired retention batches."""
 import json
 import random
 from pathlib import Path
@@ -104,7 +104,7 @@ def main():
             random.shuffle(pool)
         samples = [(pool[i % len(pool)], pool is train[0])
                    for i in range(max(map(len, train))) for pool in train]
-        # Enable dropout on the update alone. The source model stays in evaluation mode.
+        # Keep source dropout off.
         for name, layer in model.named_modules():
             if name.endswith("lora_dropout.delta"):
                 layer.train()

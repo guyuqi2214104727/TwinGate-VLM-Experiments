@@ -8,3 +8,5 @@ peft==0.15.2
 accelerate>=1.2,<2
 bitsandbytes==0.46.1
 sentencepiece>=0.2,<0.3
+numpy>=1.26,<3
+pyarrow>=16,<24

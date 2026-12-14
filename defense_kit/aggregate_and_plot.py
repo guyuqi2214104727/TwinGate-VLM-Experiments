@@ -1,4 +1,4 @@
-"""Summarize independent paired runs. No manuscript numbers are embedded."""
+"""Aggregate paired runs across seeds."""
 
 from __future__ import annotations
 
@@ -38,7 +38,6 @@ def load_runs(paths):
 
 
 def statistic(runs, state, metric):
-    """Return (value, sample SD). Never infer zero dispersion from one run."""
     values = [r["ΔRR"] if metric == "ΔRR" else r[state][metric] for r in runs]
     if all(v is None for v in values):
         return None, None
@@ -120,7 +119,7 @@ def main():
     manifests = {}
     for record in load_runs(args.inputs):
         key = record["dataset"], record["backbone"]
-        protocol = record["eval_sha256"], record.get("slots")
+        protocol = record["eval_sha256"], record.get("slots"), record.get("attr_match", "exact")
         if manifests.setdefault(key, protocol) != protocol:
             raise ValueError(f"Inconsistent evaluation manifests: {key}")
         group = panels[key][record["method"]]

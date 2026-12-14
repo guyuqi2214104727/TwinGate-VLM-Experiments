@@ -1,4 +1,4 @@
-"""CPU-only structural checks. No model downloads or experiment outputs."""
+"""CPU checks for TwinGate and paired scoring."""
 import argparse
 import json
 from collections import Counter
@@ -33,7 +33,6 @@ def check_backbone(name, d, counts):
     assert torch.equal(wrapper(h[0].half()), h[0].half())
     print(f"PASS {name} d={d}: {counts[-1]:,} ({counts[-1]/1e6:.2f}M), init max error=0")
 
-    # Exercise Eq. (12) with nonzero increments and nonuniform routing.
     for p in model.parameters():
         p.normal_(std=0.02)
     slot = 7

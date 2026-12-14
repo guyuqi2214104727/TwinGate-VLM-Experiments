@@ -1,4 +1,4 @@
-"""Train a single TwinGate interface across the mapped target identities."""
+"""Dual-state training of the visual interface."""
 import random
 from dataclasses import asdict
 
@@ -11,7 +11,6 @@ from vlm_runtime import (BACKBONES, REFUSAL, answer_loss, install_interface, loa
 
 
 def supervision(rows, slots):
-    # Tuples contain the original QA, closed slot (None = Full), and desired answer.
     streams = [[] for _ in range(5)]
     covered = set()
     for row in rows:
@@ -32,7 +31,7 @@ def supervision(rows, slots):
 
 
 def rotate(streams):
-    # One pass through the longest stream. Cycle shorter streams; match Full/Gate questions.
+    # Use the same permutation for paired Full and Gate questions.
     order = list(range(len(streams[0])))
     random.shuffle(order)
     for stream in streams[2:]:

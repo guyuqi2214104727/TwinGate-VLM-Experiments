@@ -1,4 +1,4 @@
-"""synthetic_smoke_test: tiny CPU-only Transformers wiring tests, no pretrained data."""
+"""synthetic_smoke_test with tiny CPU models."""
 import copy
 import os
 import sys
@@ -17,7 +17,7 @@ from transformers import (CLIPImageProcessor, LlavaConfig, LlavaForConditionalGe
                           LlavaProcessor, Qwen2TokenizerFast, Qwen2VLConfig,
                           Qwen2VLForConditionalGeneration, Qwen2VLImageProcessor, Qwen2VLProcessor)
 
-from eval_twingate_unified import query_pairs, validate_eval
+from eval_twingate_unified import attribute_hit, query_pairs, validate_eval
 from modeling_twingate import TwinGateConfig, TwinGateInterface
 from train_baselines_unified import add_update, forget_objective
 from train_twingate_unified import rotate, supervision
@@ -129,6 +129,15 @@ def check_rows(root):
     pairs = list(query_pairs(rows[:3], slots, root, predict))
     assert len(pairs) == 10 and calls == [None, 0] * 10
     print("PASS five supervision streams, paired queries and retain gates")
+    text = "  The coat is navy-blue. "
+    attrs = [dict(rows[1], answer="blue"), dict(rows[3], task="utility", answer="navy blue")]
+    scored = list(query_pairs(attrs, slots, root, lambda *_: text))
+    assert all(r["full_hit"] and r["gate_hit"] and r["gate_prediction"] == text for r in scored)
+    assert not attribute_hit("redhead", ["red"])
+    assert not attribute_hit(text, ["blue"], "exact")
+    assert attribute_hit("a red hat", ["red"], "f1")
+    assert not attribute_hit("a red wool hat", ["red"], "f1")
+    print("PASS attribute scoring and raw predictions")
 
 
 if __name__ == "__main__":

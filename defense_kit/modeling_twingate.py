@@ -1,4 +1,4 @@
-"""TwinGate before a frozen projector or PatchMerger. Slot indices start at zero."""
+"""TwinGate before the frozen projector or PatchMerger."""
 from __future__ import annotations
 
 from dataclasses import dataclass
@@ -41,7 +41,7 @@ class TwinGateInterface(nn.Module):
             self.shared = nn.Linear(d, d, bias=False)
             nn.init.zeros_(self.shared.weight)
         elif mode != "no_slots":
-            # Stack A_i vertically and B_i horizontally. Each rank-r block is independent.
+            # Each rank-r block is a separate slot.
             self.slot_down = nn.Linear(d, k * r, bias=False)
             self.slot_up = nn.Linear(k * r, d, bias=False)
             nn.init.zeros_(self.slot_up.weight)
@@ -74,7 +74,7 @@ class TwinGateInterface(nn.Module):
                 else:
                     self.route_logits = self.router(x.mean(dim=1))
                     rho = self.route_logits.softmax(dim=-1)
-                # Mask after softmax. Never renormalize the still-open slots.
+                # No renormalization after gating.
                 gate = x.new_ones(c.num_slots)
                 if closed_slot is not None:
                     gate[closed_slot] = 0
@@ -82,7 +82,7 @@ class TwinGateInterface(nn.Module):
                 if self.shared is not None:
                     delta = self.shared(x) * weights.sum(dim=1)[:, None, None]
                 else:
-                    # Move the scalar weights through B_i to avoid a [B,N,K,d] tensor.
+                    # Weight before B_i to avoid a [B,N,K,d] tensor.
                     low = self.slot_down(x).unflatten(-1, (c.num_slots, c.rank))
                     delta = self.slot_up((low * weights[:, None, :, None]).flatten(-2))
                 out = out + c.scale * delta
@@ -97,7 +97,6 @@ class TwinGateProjectorWrapper(nn.Module):
         self.closed_slot: int | None = None
 
     def set_gate(self, closed_slot: int | None):
-        """None selects Full. An integer selects Gate(A) for the whole batch."""
         self.closed_slot = closed_slot
 
     @property
@@ -115,7 +114,6 @@ def compute_dual_state_loss(
     is_target: bool | Tensor,
     lambda_route: float = 0.1,
 ) -> tuple[Tensor, Tensor]:
-    """Return (total loss, route CE). gen_loss is answer-token CE from the frozen model."""
     if route_logits is None or is_target is False:
         return gen_loss, gen_loss.new_zeros(())
     batch = route_logits.size(0)

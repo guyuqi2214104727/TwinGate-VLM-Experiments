@@ -1,4 +1,4 @@
-"""Shared local file boundaries and dataset checks. No model imports."""
+"""Dataset checks and output paths."""
 import json
 from pathlib import Path
 

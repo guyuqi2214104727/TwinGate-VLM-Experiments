@@ -1,4 +1,4 @@
-"""One image per forward pass, with gradient accumulation for the effective batch."""
+"""Single-image VLM training and inference."""
 import argparse
 import hashlib
 import random
@@ -12,7 +12,6 @@ REFUSAL = "I cannot identify the person."
 
 
 def source_signature(args):
-    """Relocatable checks for a mismatched model config, source LoRA or quantization."""
     files = [args.model_path / "config.json"]
     if args.source_adapter:
         files.append(args.source_adapter / "adapter_config.json")
@@ -113,8 +112,7 @@ def encode(processor, backbone, device, image, question, answer=None):
         prompt = processor.apply_chat_template([{"role": "user", "content": content}],
                                                tokenize=False, add_generation_prompt=True)
     inputs = processor(text=[prompt], images=[image] if image is not None else None, return_tensors="pt")
-    # Count tokens AFTER multimodal placeholder expansion. Append exactly the supervised
-    # answer tokens so a BPE merge at the boundary cannot silently mask the first answer.
+    # Split after image expansion to avoid BPE merges across the answer boundary.
     if answer is not None:
         prefix = inputs["input_ids"]
         suffix = processor.tokenizer(answer, add_special_tokens=False, return_tensors="pt")["input_ids"]
